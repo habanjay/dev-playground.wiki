@@ -1,16 +1,16 @@
 - [Playground](Playground.md)
-- [.NET Wiki](.NET-Wiki)
-	- [📘 Fundamentals](Fundamentals)
-	- 📦 Base Class Library
-	- 🧑‍💻 C# Language
-	- 🏛️ Patterns and Architecture
-	- 🌐 ASP.NET Core
-	- 🗄️ Data and Persistence
-	- ☁️ Cloud and Deployment
-	- 🧪 Testing and Quality
-	- 🚀 Performance
-	- 🔐 Security
-	- ⚙️ DevOps and CI/CD
-	- 🧰 Tools and Ecosystem
-	- 📁 Templates and Conventions
-	- 📋 Playbooks and Onboarding
+- [.NET Wiki](.NET-Wiki.md)
+	- [📘 Fundamentals](Fundamentals.md)
+	- [📦 Base Class Library](BCL.md)
+	- [🧑‍💻 C# Language](CSharp-Language.md)
+	- [🏛️ Patterns and Architecture](Patterns-Architecture.md)
+	- [🌐 ASP.NET Core](ASP.NET-Core.md)
+	- [🗄️ Data and Persistence](Data-Persistence.md)
+	- [☁️ Cloud and Deployment](Cloud-Deployment.md)
+	- [🧪 Testing and Quality](Testing-Quality.md)
+	- [🚀 Performance](Performance.md)
+	- [🔐 Security](Security.md)
+	- [⚙️ DevOps and CI/CD](DevOps-CICD.md)
+	- [🧰 Tools and Ecosystem](Tools-Ecosystem.md)
+	- [📁 Templates and Conventions](Templates-Conventions.md)
+	- [📋 Playbooks and Onboarding](Playbooks-Onboarding.md)

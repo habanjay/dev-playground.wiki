@@ -1,0 +1,30 @@
+# ASP.NET Core
+
+## Middleware Pipeline
+
+## Routing
+- Endpoint routing
+- Minimal APIs vs Controllers
+
+## Dependency Injection
+
+## Filters
+
+## Model Binding & Validation
+
+## Configuration System
+
+## Logging
+- ILogger
+- Providers
+
+## Hosting
+- Kestrel
+- IIS
+
+## gRPC
+
+## SignalR
+
+## Background Services
+- IHostedService
