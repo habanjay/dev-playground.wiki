@@ -1,15 +1,15 @@
-.NET Wiki
- ├── Fundamentals
- ├── BCL
- ├── C# Language
- ├── Patterns & Architecture
- ├── ASP.NET Core
- ├── Data & Persistence
- ├── Cloud & Deployment
- ├── Testing & Quality
- ├── Performance
- ├── Security
- ├── DevOps & CI/CD
- ├── Tools & Ecosystem
- ├── Templates & Conventions
- └── Playbooks & Onboarding
+- [.NET Wiki](.NET-Wiki.md)
+	- [📘 Fundamentals](Fundamentals.md)
+	- 📦 Base Class Library
+	- 🧑‍💻 C# Language
+	- 🏛️ Patterns and Architecture
+	- 🌐 ASP.NET Core
+	- 🗄️ Data and Persistence
+	- ☁️ Cloud and Deployment
+	- 🧪 Testing and Quality
+	- 🚀 Performance
+	- 🔐 Security
+	- ⚙️ DevOps and CI/CD
+	- 🧰 Tools and Ecosystem
+	- 📁 Templates and Conventions
+	- 📋 Playbooks and Onboarding
