@@ -58,5 +58,6 @@ flowchart TD
 See the dedicated pages for each category:
 
 - 🏗️ [Creational Patterns](Creational-Patterns)  
+	- [🔒 Singleton](Singleton)
 - 🧱 [Structural Patterns](Structural-Patterns)  
 - 🔄 [Behavioral Patterns](Behavioral-Patterns)

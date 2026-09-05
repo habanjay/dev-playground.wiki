@@ -8,7 +8,7 @@ Creational patterns deal with **how objects are created**. They help make system
 
 ---
 
-## 1. 🔒 Singleton
+## 1. 🔒 [Singleton](Singleton)
 Ensures a class has only one instance and provides a global point of access to it.
 
 ---

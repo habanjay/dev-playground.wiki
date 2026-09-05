@@ -3,7 +3,7 @@
 ## Design Patterns
 - [Why Use Design Patterns?](Design-Patterns)
 - [Creational Patterns](Creational-Patterns)
-	- Singleton
+	- [🔒 Singleton](Singleton)
 	- Factory Method
 	- Abstract Factory
 	- Builder
@@ -31,7 +31,7 @@
 - Event Sourcing
 - Outbox
 - Saga
-- Circuit Breaker
+- [⚡ Circuit Breaker](CircuitBreaker)
 - Retry
 - Cache-Aside
 - Producer–Consumer (Channels)

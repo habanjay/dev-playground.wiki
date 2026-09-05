@@ -6,6 +6,7 @@
 	- [🏛️ Patterns and Architecture](Patterns-Architecture)
 		- [🧩 Design Patterns](Design-Patterns)
 			- [🏗️ Creational Patterns](Creational-Patterns)
+				- [🔒 Singleton](Singleton)
 			- [🧱 Structural Patterns](Structural-Patterns)
 			- [🔄 Behavioral Patterns](Behavioral-Patterns)
 		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)
