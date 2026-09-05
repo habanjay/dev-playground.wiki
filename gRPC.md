@@ -40,7 +40,7 @@ Client ----> Request ----> Server
 Client <==== Continuous Stream ====> Server
 ```
 
-### 🏗️ Recommended RTIS Architecture
+### 🏗️ Package Tracking Architecture Sample
 
 ```text
 +---------------------------+
@@ -57,10 +57,10 @@ Client <==== Continuous Stream ====> Server
              | gRPC (HTTP/2)
              v
 +---------------------------+
-|   RTIS Microservices      |
-|  - Vehicle Tracking       |
-|  - Predictions Engine     |
-|  - Schedule Service       |
+| Package Tracking Services |
+|  - Tracking Service       |
+|  - Delivery Estimate      |
+|  - Notification Service   |
 |  - Alerts & Events        |
 +---------------------------+
              |
@@ -71,72 +71,72 @@ Client <==== Continuous Stream ====> Server
 +---------------------------+
 ```
 
-This hybrid model is ideal for TransLink RTIS:
+This hybrid model works well for package tracking:
 
 ```text
-REST/gRPC-Web for browser -> gRPC for backend -> streaming for telemetry
+REST/gRPC-Web for browser -> gRPC for backend -> streaming for tracking events
 ```
 
 ## 📜 .proto Starter Template
 
-This production-oriented starter template is tailored for transit systems.
+This production-oriented starter template is tailored for a package tracking service.
 
 ```proto
 syntax = "proto3";
 
-package rtis.v1;
+package tracking.v1;
 
-option csharp_namespace = "RTIS.Grpc";
+option csharp_namespace = "Tracking.Grpc";
 
-message VehiclePosition {
-  string vehicle_id = 1;
+message PackageLocation {
+  string package_id = 1;
   double latitude = 2;
   double longitude = 3;
   int64 timestamp = 4;
 }
 
-message PositionRequest {
-  repeated string vehicle_ids = 1;
+message PackageRequest {
+  repeated string package_ids = 1;
 }
 
-message PositionStreamRequest {
-  string route_id = 1;
+message TrackingStreamRequest {
+  repeated string package_ids = 1;
 }
 
-message Prediction {
-  string trip_id = 1;
-  string stop_id = 2;
-  int32 arrival_seconds = 3;
+message DeliveryEstimate {
+  string package_id = 1;
+  string destination = 2;
+  int32 remaining_minutes = 3;
 }
 
-message PredictionRequest {
-  string route_id = 1;
+message DeliveryEstimateRequest {
+  string package_id = 1;
 }
 
-service RtisService {
-  // Unary
-  rpc GetVehiclePositions(PositionRequest)
-      returns (stream VehiclePosition);
+service PackageTrackingService {
+  // Server-streaming
+  rpc GetPackageLocations(PackageRequest)
+      returns (stream PackageLocation);
 
   // Server-streaming
-  rpc StreamVehiclePositions(PositionStreamRequest)
-      returns (stream VehiclePosition);
+  rpc StreamPackageUpdates(TrackingStreamRequest)
+      returns (stream PackageLocation);
 
   // Unary
-  rpc GetPredictions(PredictionRequest)
-      returns (stream Prediction);
+  rpc GetDeliveryEstimate(DeliveryEstimateRequest)
+      returns (DeliveryEstimate);
 }
 ```
 
 This gives your team:
 
-- Vehicle telemetry
-- Route-based streaming
-- Prediction feeds
+- Package location updates
+- Shipment status streaming
+- Delivery estimates
 - Strong typing
 - Versionable contracts
 
-## 📊 RTIS-Specific Comparison
+## 📊 Package Tracking API Comparison
 
 | Feature / Need | REST | gRPC | GraphQL |
 | --- | --- | --- | --- |
@@ -150,14 +150,14 @@ This gives your team:
 | Client-driven queries | ⭐ | ⭐ | ⭐⭐⭐⭐⭐ |
 | Operational complexity | ⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ |
 
-## 🧭 RTIS Recommendation
+## 🧭 Package Tracking API Sample
 
 - **Frontend:** REST or gRPC-Web
 - **Backend:** gRPC
-- **Telemetry:** gRPC streaming
+- **Tracking updates:** gRPC streaming
 - **Analytics:** REST or GraphQL, optionally
 
-This aligns well with real-time transit workloads.
+This aligns well with package tracking workloads without coupling the example to a specific organization or product.
 
 ## 🧠 Key Takeaway
 
@@ -170,4 +170,4 @@ Choose an API style based on:
 - Browser compatibility
 - Operational complexity
 
-For RTIS, gRPC is the backbone, REST/gRPC-Web is the edge, and streaming is the real-time advantage.
+For a package tracking platform, gRPC can serve as the internal backbone, REST/gRPC-Web can serve browser clients, and streaming can deliver real-time tracking updates.
