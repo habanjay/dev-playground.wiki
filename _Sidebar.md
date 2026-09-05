@@ -1,4 +1,4 @@
-- [Playground](Playground)
+- [Playground](01-Playground.md)
 - [.NET Wiki](.NET-Wiki)
 	- [📘 Fundamentals](Fundamentals)
 	- 📦 Base Class Library
