@@ -1,5 +1,5 @@
-- [.NET Wiki](.NET-Wiki.md)
-	- [📘 Fundamentals](Fundamentals.md)
+- [.NET Wiki](.NET-Wiki)
+	- [📘 Fundamentals](Fundamentals)
 	- 📦 Base Class Library
 	- 🧑‍💻 C# Language
 	- 🏛️ Patterns and Architecture
