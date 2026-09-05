@@ -1,21 +1,21 @@
 # Patterns & Architecture
 
 ## Design Patterns
-- [Why Use Design Patterns?](Patterns/Design/Design-Patterns)
-- [Creational Patterns](Patterns/Design/Creational-Patterns)
+- [Why Use Design Patterns?](Design-Patterns)
+- [Creational Patterns](Creational-Patterns)
 	- Singleton
 	- Factory Method
 	- Abstract Factory
 	- Builder
 	- Prototype
-- [Structural Patterns](Patterns/Design/Structural-Patterns)
+- [Structural Patterns](Structural-Patterns)
 	- Adapter
 	- Decorator
 	- Facade
 	- Proxy
 	- Composite
 	- Bridge
-- [Behavioral Patterns](Patterns/Design/Behavioral-Patterns)
+- [Behavioral Patterns](Behavioral-Patterns)
 	- Strategy
 	- Observer
 	- Command
