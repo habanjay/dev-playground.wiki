@@ -1,5 +1,3 @@
-# 🧪 Developer Playground
-
 ![Playground](https://img.shields.io/badge/Playground-Experiments-0B7285)
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-12%2B-239120?logo=csharp&logoColor=white)

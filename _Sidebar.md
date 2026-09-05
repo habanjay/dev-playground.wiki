@@ -10,7 +10,7 @@
 			- [🧱 Structural Patterns](Structural-Patterns)
 			- [🔄 Behavioral Patterns](Behavioral-Patterns)
 		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)
-			- [⚡ Circuit Breaker](CircuitBreaker)
+			- [⚡ Circuit Breaker](Circuit-Breaker)
 		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)
 	- [🌐 ASP.NET Core](ASP.NET-Core)
 	- [🗄️ Data and Persistence](Data-Persistence)

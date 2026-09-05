@@ -1,5 +1,3 @@
-# Creational Design Patterns
-
 ![C#](https://img.shields.io/badge/C%23-12%2B-239120?logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![Category](https://img.shields.io/badge/Category-Creational%20Patterns-0B7285)

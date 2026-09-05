@@ -1,5 +1,3 @@
-# Patterns & Architecture
-
 ## Design Patterns
 - [Why Use Design Patterns?](Design-Patterns)
 - [Creational Patterns](Creational-Patterns)
@@ -31,7 +29,7 @@
 - Event Sourcing
 - Outbox
 - Saga
-- [⚡ Circuit Breaker](CircuitBreaker)
+- [⚡ Circuit Breaker](Circuit-Breaker)
 - Retry
 - Cache-Aside
 - Producer–Consumer (Channels)

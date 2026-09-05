@@ -1,5 +1,3 @@
-# Circuit Breaker Pattern in .NET
-
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![Polly](https://img.shields.io/badge/Polly-Resilience-0B7285)
 

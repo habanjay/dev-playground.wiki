@@ -1,5 +1,3 @@
-# .NET Fundamentals
-
 ## Overview
 - CLR
 - JIT compilation
