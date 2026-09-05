@@ -1,9 +1,22 @@
 - [Playground](Playground)
 - [.NET Wiki](.NET-Wiki)
+
+![.NET](https://img.shields.io/badge/.NET-Wiki-512BD4?logo=dotnet&logoColor=white)
+
 	- [📘 Fundamentals](Fundamentals)
 	- [📦 Base Class Library](BCL)
 	- [🧑‍💻 C# Language](CSharp-Language)
 	- [🏛️ Patterns and Architecture](Patterns-Architecture)
+
+![Patterns](https://img.shields.io/badge/Patterns-Architecture-0B7285)
+
+		- [🧩 Design Patterns](Patterns/Design/Design-Patterns)
+			- [🏗️ Creational Patterns](Patterns/Design/Creational-Patterns)
+			- [🧱 Structural Patterns](Patterns/Design/Structural-Patterns)
+			- [🔄 Behavioral Patterns](Patterns/Design/Behavioral-Patterns)
+		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)
+			- [⚡ Circuit Breaker](Patterns/Enterprise/CircuitBreaker)
+		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)
 	- [🌐 ASP.NET Core](ASP.NET-Core)
 	- [🗄️ Data and Persistence](Data-Persistence)
 	- [☁️ Cloud and Deployment](Cloud-Deployment)

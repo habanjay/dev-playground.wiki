@@ -1,0 +1,67 @@
+# Behavioral Design Patterns
+
+![C#](https://img.shields.io/badge/C%23-12%2B-239120?logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
+![Category](https://img.shields.io/badge/Category-Behavioral%20Patterns-0B7285)
+
+Behavioral patterns deal with **communication and responsibility between objects**. They help define how objects interact and distribute responsibilities.
+
+---
+
+## 1. 🧭 Strategy
+Defines a family of algorithms, encapsulates each one, and makes them interchangeable.
+
+---
+
+## 2. 👀 Observer
+Defines a one‑to‑many dependency so when one object changes state, all dependents are notified automatically.
+
+---
+
+## 3. 🎯 Command
+Encapsulates a request as an object, allowing parameterization of clients with different requests.
+
+---
+
+## 4. 🤝 Mediator
+Encapsulates how a set of objects interact, reducing direct dependencies between them.
+
+---
+
+## 5. ⛓️ Chain of Responsibility
+Passes a request along a chain of handlers until one handles it.
+
+---
+
+## 6. 🔀 State
+Allows an object to alter its behavior when its internal state changes.
+
+---
+
+## 7. 📋 Template Method
+Defines the skeleton of an algorithm in a base class but lets subclasses override specific steps.
+
+---
+
+## 8. 🚶 Iterator
+Provides a way to access elements of a collection sequentially without exposing its underlying representation.
+
+---
+
+## 🗺️ Behavioral Patterns at a Glance
+
+```mermaid
+flowchart LR
+	Client[Client] --> Strategy[Strategy]
+	Client --> Command[Command]
+	Command --> Mediator[Mediator]
+	Mediator --> Colleagues[Collaborating objects]
+	Subject[Subject] --> Observer[Observer]
+	Observer --> Subscribers[Subscribers]
+	Request[Request] --> Chain[Chain of Responsibility]
+	Chain --> Handler[Handler sequence]
+	Context[Context] --> State[State]
+	State --> Behavior[Current behavior]
+	Collection[Collection] --> Iterator[Iterator]
+	Iterator --> Elements[Elements]
+```

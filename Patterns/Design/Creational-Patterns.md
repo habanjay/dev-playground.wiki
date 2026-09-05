@@ -1,0 +1,50 @@
+# Creational Design Patterns
+
+![C#](https://img.shields.io/badge/C%23-12%2B-239120?logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
+![Category](https://img.shields.io/badge/Category-Creational%20Patterns-0B7285)
+
+Creational patterns deal with **how objects are created**. They help make systems independent of how their objects are constructed, composed, and represented.
+
+---
+
+## 1. 🔒 Singleton
+Ensures a class has only one instance and provides a global point of access to it.
+
+---
+
+## 2. 🏭 Factory Method
+Defines an interface for creating an object, letting subclasses decide which class to instantiate.
+
+---
+
+## 3. 🧰 Abstract Factory
+Provides an interface for creating families of related or dependent objects without specifying their concrete classes.
+
+---
+
+## 4. 🧱 Builder
+Separates the construction of a complex object from its representation so the same process can create different representations.
+
+---
+
+## 5. 🧬 Prototype
+Creates new objects by copying an existing object (cloning).
+
+---
+
+## 🗺️ Pattern Selection Guide
+
+```mermaid
+flowchart TD
+	Need[Need to create objects]
+	Need --> One[One shared instance?]
+	One -->|Yes| Singleton[Singleton]
+	One -->|No| Family[Family of related objects?]
+	Family -->|Yes| AbstractFactory[Abstract Factory]
+	Family -->|No| Complex[Complex construction?]
+	Complex -->|Yes| Builder[Builder]
+	Complex -->|No| Existing[Existing object to copy?]
+	Existing -->|Yes| Prototype[Prototype]
+	Existing -->|No| Factory[Factory Method]
+```
