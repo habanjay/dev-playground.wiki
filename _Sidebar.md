@@ -13,6 +13,7 @@
 			- [⚡ Circuit Breaker](Circuit-Breaker)
 		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)
 	- [🌐 ASP.NET Core](ASP.NET-Core)
+			- [🔌 gRPC](gRPC)
 	- [🗄️ Data and Persistence](Data-Persistence)
 	- [☁️ Cloud and Deployment](Cloud-Deployment)
 	- [🧪 Testing and Quality](Testing-Quality)

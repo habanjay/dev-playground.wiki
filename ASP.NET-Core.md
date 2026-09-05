@@ -22,7 +22,7 @@
 - Kestrel
 - IIS
 
-## gRPC
+## 🔌 [gRPC](gRPC)
 
 ## SignalR
 
