@@ -24,6 +24,8 @@
 
 ## 🔌 [gRPC](gRPC)
 
+## 📑 [OpenAPI Specification](OpenAPI-Specification)
+
 ## SignalR
 
 ## Background Services

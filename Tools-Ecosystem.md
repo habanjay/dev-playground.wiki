@@ -8,6 +8,8 @@
 - FluentValidation
 
 ## Code Generation Tools
+- [OpenAPI Specification](OpenAPI-Specification)
+- NSwag and client generation
 
 ## IDE Tips
 - Rider

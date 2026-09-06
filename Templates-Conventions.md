@@ -7,6 +7,7 @@
 ## Solution Layout
 
 ## API Versioning
+- [Versioned OpenAPI documents](OpenAPI-Specification#versioned-openapi-documents)
 
 ## Logging Conventions
 

@@ -14,6 +14,7 @@
 		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)
 	- [🌐 ASP.NET Core](ASP.NET-Core)
 			- [🔌 gRPC](gRPC)
+			- [📑 OpenAPI Specification](OpenAPI-Specification)
 	- [🗄️ Data and Persistence](Data-Persistence)
 	- [☁️ Cloud and Deployment](Cloud-Deployment)
 	- [🧪 Testing and Quality](Testing-Quality)
