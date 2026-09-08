@@ -13,6 +13,7 @@
 			- [⚡ Circuit Breaker](Circuit-Breaker)
 		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)
 	- [🌐 ASP.NET Core](ASP.NET-Core)
+			- [⚡ Minimal APIs](Minimal-Api)
 			- [🔌 gRPC](gRPC)
 			- [📑 OpenAPI Specification](OpenAPI-Specification)
 	- [🗄️ Data and Persistence](Data-Persistence)

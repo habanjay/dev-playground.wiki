@@ -543,6 +543,7 @@ Keep generated client code in the client project, not in the API project. This a
 - Prefer explicit response metadata when the return type or status code cannot be inferred.
 - Keep request and response DTOs separate from persistence entities.
 - Use XML comments for controller actions and `WithSummary` or `WithDescription` for minimal APIs.
+- See [Minimal APIs in ASP.NET Core](Minimal-Api) for endpoint organization, metadata, validation, versioning, and streaming patterns.
 - Add realistic, valid examples to request and response schemas.
 - Use tags consistently to organize operations.
 - Use transformers for cross-cutting behavior, not for ordinary endpoint descriptions.

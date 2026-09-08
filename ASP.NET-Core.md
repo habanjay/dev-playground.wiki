@@ -4,6 +4,7 @@
 
 ## Routing
 - Endpoint routing
+- [Minimal APIs](Minimal-Api)
 - Minimal APIs vs Controllers
 
 ## Dependency Injection
