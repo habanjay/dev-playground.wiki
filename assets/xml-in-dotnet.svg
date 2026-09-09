@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eef6ff" />
+      <stop offset="1" stop-color="#dce8f7" />
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#5B8DEF" />
+      <stop offset="1" stop-color="#1B6EF3" />
+    </linearGradient>
+    <linearGradient id="gray" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#334155" />
+      <stop offset="1" stop-color="#172033" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="420" fill="url(#bg)" />
+
+  <text x="40" y="54" font-family="Segoe UI, Arial" font-size="26" font-weight="700" fill="#1e3a5f">
+    XML Workflow
+  </text>
+
+  <rect x="60" y="120" width="180" height="210" rx="16" fill="#ffffff" filter="url(#shadow)" stroke="#bcd0ea" stroke-width="1" />
+  <text x="87" y="155" font-family="Segoe UI, Arial" font-size="18" font-weight="700" fill="#1e3a5f">Supplier</text>
+  <text x="87" y="184" font-family="Segoe UI, Arial" font-size="14" fill="#475569">Product Feed</text>
+  <rect x="82" y="210" width="135" height="44" rx="8" fill="#eaf1ff" stroke="#8bb4ff" />
+  <text x="111" y="239" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#204a9a">products.xml</text>
+
+  <path d="M240 225 L320 225" fill="none" stroke="#607295" stroke-width="3" />
+  <polygon points="320,225 310,220 310,230" fill="#607295" />
+
+  <rect x="320" y="120" width="180" height="210" rx="16" fill="#ffffff" filter="url(#shadow)" stroke="#bcd0ea" stroke-width="1" />
+  <text x="350" y="155" font-family="Segoe UI, Arial" font-size="18" font-weight="700" fill="#1e3a5f">Validate</text>
+  <text x="350" y="184" font-family="Segoe UI, Arial" font-size="14" fill="#475569">XSD Schema</text>
+  <rect x="344" y="205" width="136" height="44" rx="8" fill="#e7f8ee" stroke="#70b789" />
+  <text x="365" y="234" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#236b5f">products.xsd</text>
+
+  <path d="M500 225 L580 225" fill="none" stroke="#607295" stroke-width="3" />
+  <polygon points="580,225 570,220 570,230" fill="#607295" />
+
+  <rect x="580" y="120" width="180" height="210" rx="16" fill="url(#gray)" filter="url(#shadow)" />
+  <text x="610" y="155" font-family="Segoe UI, Arial" font-size="18" font-weight="700" fill="#f8fafc">.NET</text>
+  <text x="610" y="184" font-family="Segoe UI, Arial" font-size="14" fill="#d6e4ff">System.Xml.Linq</text>
+  <rect x="610" y="210" width="120" height="45" rx="8" fill="#ffffff" opacity="0.92" />
+  <text x="620" y="240" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#1d4ed8">XDocument</text>
+
+  <text x="85" y="370" font-family="Segoe UI, Arial" font-size="14" fill="#4b5563">Download</text>
+  <text x="355" y="370" font-family="Segoe UI, Arial" font-size="14" fill="#4b5563">Validate</text>
+  <text x="633" y="370" font-family="Segoe UI, Arial" font-size="14" fill="#4b5563">Transform</text>
+</svg>

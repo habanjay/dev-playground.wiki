@@ -3,6 +3,7 @@
 	- [📘 Fundamentals](Fundamentals)
 	- [📦 Base Class Library](BCL)
 		- [📘 .NET BCL Fundamentals](.NET-BCL-Fundamentals)
+		- [📄 XML in .NET](XML-in-.NET)
 	- [🧑‍💻 C# Language](CSharp-Language)
 	- [🏛️ Patterns and Architecture](Patterns-Architecture)
 		- [🧩 Design Patterns](Design-Patterns)
