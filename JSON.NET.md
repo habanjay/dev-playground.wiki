@@ -1,5 +1,7 @@
 # JSON in .NET
 
+Related: [BCL](BCL) · [XML in .NET](XML-in-.NET) · [Data & Persistence](Data-Persistence) · [Fundamentals](Fundamentals)
+
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-Data%20Format-4EAF47?logo=json&logoColor=white)
 ![System.Text.Json](https://img.shields.io/badge/System.Text.Json-Serializer-5C2D91)

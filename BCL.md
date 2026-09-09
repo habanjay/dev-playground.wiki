@@ -3,7 +3,7 @@
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![BCL](https://img.shields.io/badge/BCL-Base%20Class%20Library-0B7285)
 
-Related: [Fundamentals](Fundamentals) · [.NET BCL Fundamentals](.NET-BCL-Fundamentals)
+Related: [Fundamentals](Fundamentals) · [.NET BCL Fundamentals](.NET-BCL-Fundamentals) · [XML in .NET](XML-in-.NET) · [JSON in .NET](JSON.NET)
 
 ## System Namespace Overview
 
