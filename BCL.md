@@ -38,6 +38,14 @@ Some of the most common BCL capabilities include:
 
 The BCL sits below application frameworks. It provides the general-purpose building blocks that higher-level frameworks rely on.
 
+## Related topics
+
+- [HttpClient in .NET](HttpClient)
+- [JSON in .NET](JSON.NET)
+- [XML in .NET](XML-in-.NET)
+- [OpenAPI Specification](OpenAPI-Specification)
+- [ASP.NET Core](ASP.NET-Core)
+
 In the early days, the BCL had different names and versions depending on the .NET implementation. Over time, .NET evolved into a unified platform where multiple application types share the same core library surface.
 
 ## A brief history of .NET and the BCL
