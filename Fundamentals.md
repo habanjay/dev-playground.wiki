@@ -3,7 +3,7 @@
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-12%2B-239120?logo=csharp&logoColor=white)
 
-Related: [BCL](BCL) · [.NET BCL Fundamentals](.NET-BCL-Fundamentals) · [.NET Wiki](.NET-Wiki)
+Related: [BCL](BCL) · [.NET Wiki](.NET-Wiki)
 
 ## Overview
 - CLR
