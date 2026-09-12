@@ -4,6 +4,7 @@
 	- [📦 Base Class Library](BCL)
 		- [ XML in .NET](XML-in-.NET)
 		- [🧾 JSON in .NET](JSON.NET)
+		- [🔤 LINQ in C#](LINQ)
 	- [🧑‍💻 C# Language](CSharp-Language)
 	- [🏛️ Patterns and Architecture](Patterns-Architecture)
 		- [🧩 Design Patterns](Design-Patterns)

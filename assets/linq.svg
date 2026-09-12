@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="640" y1="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10243F" />
+      <stop offset="1" stop-color="#162E1E" />
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="420" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6EE7B7" />
+      <stop offset="1" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" rx="20" fill="url(#bg)" />
+
+  <g opacity="0.96">
+    <path d="M62 260 C134 196, 150 210, 175 150 C195 110, 245 104, 280 150 C310 170, 330 170, 340 150 C360 140, 388 144, 400 176 C418 204, 448 196, 456 172 C472 196, 502 210, 530 180 C550 156, 570 160, 586 176" fill="none" stroke="url(#line)" stroke-width="4" />
+    <path d="M66 96 L120 96 L120 150 L154 150" fill="none" stroke="#A7F3D0" stroke-width="2" />
+    <path d="M170 170 L176 166 L182 170 L188 166 L194 170" fill="none" stroke="#A7F3D0" stroke-width="2" />
+  </g>
+
+  <text x="50" y="70" font-family="Segoe UI, Arial" font-weight="700" font-size="30" fill="#EAFBF0">LINQ</text>
+  <text x="50" y="104" font-family="Segoe UI, Arial" font-size="16" fill="#B7F0D4">Language Integrated Query</text>
+
+  <g>
+    <rect x="56" y="128" width="180" height="118" rx="10" fill="#0F172A" opacity="0.82" stroke="#8BE9B8" stroke-width="1" />
+    <text x="78" y="155" font-family="Segoe UI, Arial" font-size="15" fill="#CFFAFE">from product in products</text>
+    <text x="78" y="178" font-family="Segoe UI, Arial" font-size="15" fill="#CFFAFE">where product.Active</text>
+    <text x="78" y="201" font-family="Segoe UI, Arial" font-size="15" fill="#CFFAFE">orderby product.Name</text>
+    <text x="78" y="224" font-family="Segoe UI, Arial" font-size="15" fill="#CFFAFE">select product</text>
+  </g>
+
+  <g>
+    <path d="M308 120 C325 100, 355 110, 350 135 C342 160, 318 155, 300 140" fill="none" stroke="#7DD3FC" stroke-width="2" />
+    <circle cx="264" cy="170" r="20" fill="#8B5CF6" opacity="0.95" />
+    <circle cx="350" cy="170" r="20" fill="#34D399" opacity="0.95" />
+    <circle cx="436" cy="170" r="20" fill="#FBBF24" opacity="0.95" />
+    <text x="256" y="176" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">Where</text>
+    <text x="342" y="176" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">Select</text>
+    <text x="427" y="176" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">Order</text>
+  </g>
+
+  <g>
+    <rect x="278" y="230" width="180" height="58" rx="8" fill="#102B2E" stroke="#6EE7B7" stroke-width="1" />
+    <text x="290" y="254" font-family="Segoe UI, Arial" font-size="14" fill="#D1FAE5">IEnumerable&lt;T&gt;</text>
+    <text x="290" y="272" font-family="Segoe UI, Arial" font-size="14" fill="#D1FAE5">Query • Filter • Project</text>
+  </g>
+</svg>

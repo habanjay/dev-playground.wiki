@@ -175,7 +175,7 @@ Use these APIs for asynchronous execution, parallelism, and synchronization.
 Use diagnostics for logging, tracing, and runtime monitoring.
 
 ### System.Linq
-Use LINQ to filter, sort, group, and transform in-memory data.
+Use LINQ to filter, sort, group, and transform in-memory data. See the focused guide: [LINQ in C#](LINQ).
 
 ## Real-world example: e-commerce order processing
 

@@ -7,6 +7,7 @@ Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) ·
 - Migrations
 - Tracking vs NoTracking
 - LINQ pitfalls
+- [LINQ in C#](LINQ)
 - Performance tuning
 
 ## Dapper

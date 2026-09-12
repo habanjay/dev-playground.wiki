@@ -18,6 +18,11 @@
 - Synchronization context
 - Common pitfalls
 
+## LINQ
+- [LINQ in C#](LINQ)
+- Query syntax vs method syntax
+- `Where`, `Select`, `OrderBy`, `GroupBy`, and `Aggregate`
+
 ## Source Generators
 
 ## Roslyn Analyzers
