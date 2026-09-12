@@ -11,6 +11,7 @@
 			- [🏗️ Creational Patterns](Creational-Patterns)
 				- [🔒 Singleton](Singleton)
 				- [🧱 Builder](Builder)
+				- [🧬 Prototype](Prototype)
 			- [🧱 Structural Patterns](Structural-Patterns)
 			- [🔄 Behavioral Patterns](Behavioral-Patterns)
 		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)

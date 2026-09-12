@@ -26,8 +26,10 @@ Separates the construction of a complex object from its representation so the sa
 
 ---
 
-## 5. 🧬 Prototype
+## 5. [🧬 Prototype](Prototype)
 Creates new objects by copying an existing object (cloning).
+
+Related creational pages: [Singleton](Singleton), [Builder](Builder).
 
 ---
 
