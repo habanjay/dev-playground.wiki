@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 30px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 18px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 14px Arial, sans-serif; fill: #475569; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; rx: 12; }
+      .director { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .builder { fill: #ddd6fe; stroke: #7c3aed; stroke-width: 2; }
+      .concrete { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; }
+      .product { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; }
+      .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="420" />
+  <text class="title" x="34" y="45">Builder Pattern</text>
+
+  <rect class="box director" x="50" y="120" width="160" height="170" rx="12" />
+  <text class="label" x="75" y="155">Director</text>
+  <text class="small" x="75" y="185">Builds order</text>
+  <text class="small" x="75" y="210">sequence</text>
+
+  <rect class="box builder" x="260" y="120" width="170" height="170" rx="12" />
+  <text class="label" x="285" y="155">Builder</text>
+  <text class="small" x="285" y="185">BuildStep()</text>
+  <text class="small" x="285" y="210">Product()</text>
+
+  <rect class="box concrete" x="490" y="120" width="170" height="170" rx="12" />
+  <text class="label" x="515" y="155">Concrete</text>
+  <text class="small" x="515" y="185">Builder</text>
+  <text class="small" x="515" y="210">Assembles</text>
+  <text class="small" x="515" y="235">parts</text>
+
+  <rect class="box product" x="720" y="120" width="150" height="170" rx="12" />
+  <text class="label" x="745" y="155">Product</text>
+  <text class="small" x="745" y="185">Order</text>
+  <text class="small" x="745" y="210">Shipping</text>
+  <text class="small" x="745" y="235">Info</text>
+
+  <path class="arrow" d="M210 205 L260 205" />
+  <path class="arrow" d="M430 205 L490 205" />
+  <path class="arrow" d="M660 205 L720 205" />
+</svg>

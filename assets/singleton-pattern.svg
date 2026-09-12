@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 30px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 18px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 14px Arial, sans-serif; fill: #475569; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; rx: 12; }
+      .singleton { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .client { fill: #fef3c7; stroke: #d97706; stroke-width: 2; }
+      .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="420" />
+  <text class="title" x="34" y="45">Singleton Pattern</text>
+
+  <rect class="box singleton" x="120" y="120" width="280" height="180" rx="12" />
+  <text class="label" x="150" y="160">AppConfig</text>
+  <text class="small" x="150" y="190">private static readonly</text>
+  <text class="small" x="150" y="215">Lazy&lt;AppConfig&gt;_instance</text>
+  <text class="small" x="150" y="240">public static Instance</text>
+  <text class="small" x="150" y="265">private constructor</text>
+
+  <rect class="box client" x="530" y="120" width="250" height="180" rx="12" />
+  <text class="label" x="560" y="160">Client</text>
+  <text class="small" x="560" y="190">Uses AppConfig.Instance</text>
+  <text class="small" x="560" y="215">Shared object</text>
+  <text class="small" x="560" y="240">Global access point</text>
+
+  <path class="arrow" d="M400 210 L530 210" />
+</svg>
