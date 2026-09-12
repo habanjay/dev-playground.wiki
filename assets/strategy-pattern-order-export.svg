@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #334155; stroke-width: 1; }
+      .line { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .text { font-family: Segoe UI, Arial; font-size: 14px; fill: #0f172a; }
+      .small { font-family: Segoe UI, Arial; font-size: 11px; fill: #475569; }
+      .title { font-family: Segoe UI, Arial; font-size: 18px; font-weight: 700; fill: #1e293b; }
+      .box { fill: #eef2ff; stroke: #6366f1; stroke-width: 1; }
+      .csv { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1; }
+      .json { fill: #dcfce7; stroke: #16a34a; stroke-width: 1; }
+      .xml { fill: #fef3c7; stroke: #d97706; stroke-width: 1; }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0,0 8,4 0,8" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="720" height="260" rx="8" />
+
+  <text class="title" x="30" y="34">Strategy Pattern</text>
+
+  <rect class="panel" x="40" y="60" width="130" height="135" rx="8" />
+  <text class="text" x="68" y="98">Order</text>
+  <text class="small" x="57" y="122">Context</text>
+  <text class="small" x="55" y="150">Export()</text>
+
+  <rect class="panel" x="210" y="60" width="150" height="135" rx="8" />
+  <text class="text" x="238" y="98">IExportService</text>
+  <text class="small" x="230" y="122">Strategy Interface</text>
+  <text class="small" x="232" y="150">Export(Order)</text>
+
+  <rect class="csv" x="420" y="44" width="80" height="55" rx="8" />
+  <text class="text" x="435" y="70">CSV</text>
+  <text class="small" x="430" y="86">Export</text>
+
+  <rect class="json" x="420" y="120" width="80" height="55" rx="8" />
+  <text class="text" x="435" y="146">JSON</text>
+  <text class="small" x="430" y="162">Export</text>
+
+  <rect class="xml" x="420" y="196" width="80" height="55" rx="8" />
+  <text class="text" x="438" y="222">XML</text>
+  <text class="small" x="430" y="238">Export</text>
+
+  <line class="line" x1="170" y1="127" x2="210" y2="127" />
+  <line class="line" x1="360" y1="115" x2="420" y2="76" />
+  <line class="line" x1="360" y1="128" x2="420" y2="148" />
+  <line class="line" x1="360" y1="142" x2="420" y2="232" />
+
+  <text class="small" x="265" y="238">Selected at runtime</text>
+</svg>

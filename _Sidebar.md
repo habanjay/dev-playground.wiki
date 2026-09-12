@@ -16,6 +16,7 @@
 				- [🧬 Prototype](Prototype)
 			- [🧱 Structural Patterns](Structural-Patterns)
 			- [🔄 Behavioral Patterns](Behavioral-Patterns)
+				- [🧭 Strategy](Strategy)
 		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)
 			- [⚡ Circuit Breaker](Circuit-Breaker)
 		- [🏗️ Architectural Styles](Patterns-Architecture#architectural-styles)

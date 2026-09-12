@@ -6,7 +6,7 @@ Behavioral patterns deal with **communication and responsibility between objects
 
 ---
 
-## 1. 🧭 Strategy
+## 1. 🧭 [Strategy](Strategy)
 Defines a family of algorithms, encapsulates each one, and makes them interchangeable.
 
 ---
