@@ -10,6 +10,7 @@
 		- [🧩 Design Patterns](Design-Patterns)
 			- [🏗️ Creational Patterns](Creational-Patterns)
 				- [🔒 Singleton](Singleton)
+				- [🧱 Builder](Builder)
 			- [🧱 Structural Patterns](Structural-Patterns)
 			- [🔄 Behavioral Patterns](Behavioral-Patterns)
 		- [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)

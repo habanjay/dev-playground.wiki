@@ -21,7 +21,7 @@ Provides an interface for creating families of related or dependent objects with
 
 ---
 
-## 4. 🧱 Builder
+## 4. 🧱 [Builder](Builder)
 Separates the construction of a complex object from its representation so the same process can create different representations.
 
 ---

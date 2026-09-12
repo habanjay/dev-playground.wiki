@@ -57,5 +57,6 @@ See the dedicated pages for each category:
 
 - 🏗️ [Creational Patterns](Creational-Patterns)  
 	- [🔒 Singleton](Singleton)
+	- [🧱 Builder](Builder)
 - 🧱 [Structural Patterns](Structural-Patterns)  
 - 🔄 [Behavioral Patterns](Behavioral-Patterns)

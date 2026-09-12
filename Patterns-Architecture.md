@@ -2,9 +2,9 @@
 - [Why Use Design Patterns?](Design-Patterns)
 - [Creational Patterns](Creational-Patterns)
 	- [🔒 Singleton](Singleton)
+	- [🧱 Builder](Builder)
 	- Factory Method
 	- Abstract Factory
-	- Builder
 	- Prototype
 - [Structural Patterns](Structural-Patterns)
 	- Adapter
