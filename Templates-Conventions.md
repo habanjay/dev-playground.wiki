@@ -1,5 +1,7 @@
 # Templates & Conventions
 
+Related: [.NET Project Setup](.NET-Project-Setup) · [OpenAPI Specification](OpenAPI-Specification) · [ASP.NET Core](ASP.NET-Core)
+
 ## Folder Structure
 
 ## Naming Conventions

@@ -1,5 +1,7 @@
 # ASP.NET Core
 
+Related: [.NET Project Setup](.NET-Project-Setup) · [OpenAPI Specification](OpenAPI-Specification) · [gRPC](gRPC)
+
 ## Middleware Pipeline
 
 ## Routing

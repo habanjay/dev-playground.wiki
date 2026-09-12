@@ -1,5 +1,7 @@
 # 🌐 HttpClient in .NET
 
+Related: [ASP.NET Core](ASP.NET-Core) · [.NET Project Setup](.NET-Project-Setup) · [OpenAPI Specification](OpenAPI-Specification)
+
 ![HttpClient request flow](assets/httpclient-flow.svg)
 
 HttpClient is the default .NET type for communicating with HTTP APIs. In a real application, a service may need to read product information from a catalog API, send orders to an integration endpoint, or authenticate against an identity provider. A dependable client must build requests clearly, inspect response status codes, handle media types, reuse HttpClient safely, and apply retries when the network is noisy.

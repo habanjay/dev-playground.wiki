@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#172554" />
+    </linearGradient>
+    <style>
+      .title { font: 700 28px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .label { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #dbeafe; }
+      .small { font: 500 12px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .box { fill: #1e293b; stroke: #60a5fa; stroke-width: 1; rx: 12; }
+      .softbox { fill: #0f172a; stroke: #334155; stroke-width: 1; rx: 10; }
+      .edge { stroke: #93c5fd; stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="420" rx="14" fill="url(#bg)" />
+
+  <text x="40" y="42" class="title">.NET Project Setup</text>
+  <text x="40" y="74" class="small">Developer Quality • Build • Packages • Containers</text>
+
+  <g>
+    <rect x="40" y="110" width="150" height="80" class="softbox" />
+    <text x="60" y="139" class="label">📄 EditorConfig</text>
+    <text x="60" y="164" class="small">Code style</text>
+
+    <rect x="210" y="110" width="150" height="80" class="softbox" />
+    <text x="230" y="139" class="label">⚙️ Build Props</text>
+    <text x="230" y="164" class="small">Directory.Build.props</text>
+
+    <rect x="380" y="110" width="150" height="80" class="softbox" />
+    <text x="400" y="139" class="label">📦 Packages</text>
+    <text x="400" y="164" class="small">Directory.Packages.props</text>
+
+    <rect x="550" y="110" width="150" height="80" class="softbox" />
+    <text x="570" y="139" class="label">🔎 Sonar</text>
+    <text x="570" y="164" class="small">Analyzer.CSharp</text>
+
+    <rect x="720" y="110" width="180" height="80" class="softbox" />
+    <text x="740" y="139" class="label">🐳 Docker / Aspire</text>
+    <text x="740" y="164" class="small">Compose or Cloud-ready</text>
+  </g>
+
+  <g>
+    <path class="edge" d="M 190 150 H 210" />
+    <path class="edge" d="M 360 150 H 380" />
+    <path class="edge" d="M 530 150 H 550" />
+    <path class="edge" d="M 700 150 H 720" />
+  </g>
+
+  <g>
+    <rect x="80" y="260" width="800" height="90" class="box" />
+    <text x="110" y="292" class="label">Product Catalog API</text>
+    <text x="110" y="320" class="small">Shared API • Central Package Rules • Quality Gates • Container Workflow</text>
+    <text x="110" y="340" class="small">Run with Docker Compose or .NET Aspire</text>
+  </g>
+</svg>

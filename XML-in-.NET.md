@@ -1,6 +1,6 @@
 # XML in .NET
 
-Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [Data & Persistence](Data-Persistence) · [Fundamentals](Fundamentals) · [ASP.NET Core](ASP.NET-Core)
+Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [Data & Persistence](Data-Persistence) · [Fundamentals](Fundamentals) · [ASP.NET Core](ASP.NET-Core) · [.NET Project Setup](.NET-Project-Setup)
 
 ![.NET](https://img.shields.io/badge/.NET-8%2B-512BD4?logo=dotnet&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-Data%20Exchange-8B5CF6)

@@ -3,6 +3,8 @@
 ![API Style](https://img.shields.io/badge/API%20Style-Minimal%20API-0B7285)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-Ready-6BA539?logo=openapiinitiative&logoColor=white)
 
+Related: [.NET Project Setup](.NET-Project-Setup) · [ASP.NET Core](ASP.NET-Core) · [OpenAPI Specification](OpenAPI-Specification)
+
 # Minimal APIs in ASP.NET Core
 
 Minimal APIs provide a lightweight way to define HTTP endpoints in ASP.NET Core. They use the same routing, dependency injection, authentication, authorization, configuration, and hosting infrastructure as controller-based APIs, but remove controller and action ceremony.

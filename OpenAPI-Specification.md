@@ -3,6 +3,8 @@
 ![Scalar](https://img.shields.io/badge/Scalar-API%20Docs-0B7285)
 ![Contract](https://img.shields.io/badge/API-Contract--first%20ready-244C5A)
 
+Related: [.NET Project Setup](.NET-Project-Setup) · [ASP.NET Core](ASP.NET-Core) · [HttpClient in .NET](HttpClient)
+
 # OpenAPI Specification
 
 OpenAPI is a machine-readable description of an HTTP API. It is commonly written as JSON or YAML and describes the API's paths, operations, parameters, request bodies, responses, security requirements, and data schemas.

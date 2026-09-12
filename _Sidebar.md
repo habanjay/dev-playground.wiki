@@ -28,3 +28,4 @@
 	- [🧰 Tools and Ecosystem](Tools-Ecosystem)
 	- [📁 Templates and Conventions](Templates-Conventions)
 	- [📋 Playbooks and Onboarding](Playbooks-Onboarding)
+	- [🧩 .NET Project Setup](.NET-Project-Setup)
