@@ -11,12 +11,12 @@ Ensures a class has only one instance and provides a global point of access to i
 
 ---
 
-## 2. 🏭 Factory Method
+## 2. 🏭 [Factory Method](Factory)
 Defines an interface for creating an object, letting subclasses decide which class to instantiate.
 
 ---
 
-## 3. 🧰 Abstract Factory
+## 3. 🧰 [Abstract Factory](Abstract-Factory)
 Provides an interface for creating families of related or dependent objects without specifying their concrete classes.
 
 ---

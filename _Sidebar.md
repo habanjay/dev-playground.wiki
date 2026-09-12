@@ -10,6 +10,8 @@
 		- [🧩 Design Patterns](Design-Patterns)
 			- [🏗️ Creational Patterns](Creational-Patterns)
 				- [🔒 Singleton](Singleton)
+				- [🏭 Factory](Factory)
+				- [🏭 Abstract Factory](Abstract-Factory)
 				- [🧱 Builder](Builder)
 				- [🧬 Prototype](Prototype)
 			- [🧱 Structural Patterns](Structural-Patterns)
