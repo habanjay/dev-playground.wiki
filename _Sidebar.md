@@ -21,7 +21,7 @@
                     - [👀 Observer](Observer)
                     - [🧩 Null Object](Null-Object)
                     - [🧾 Specification](Specification)
-            - [🔀 State](State)
+                    - [🔀 State](State)
             - [📋 Template Method](Template-Method)
             - [🚶 Iterator](Iterator)
             - [⛓️ Chain of Responsibility](Chain-of-Responsibility)

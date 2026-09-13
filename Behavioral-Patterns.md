@@ -40,8 +40,9 @@ Passes a request along a chain of handlers until one handles it.
 
 ---
 
-## 7. 🔀 State
+## 7. [🔀 State](State)
 Allows an object to alter its behavior when its internal state changes.
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State).
 
 ---
 
