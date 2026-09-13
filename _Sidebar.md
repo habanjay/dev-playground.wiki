@@ -19,6 +19,7 @@
 - [🧭 Strategy](Strategy)
 - [🎯 Command](Command)
 - [👀 Observer](Observer)
+- [🧩 Null Object](Null-Object)
 - [🔀 State](State)
 - [📋 Template Method](Template-Method)
 - [🚶 Iterator](Iterator)

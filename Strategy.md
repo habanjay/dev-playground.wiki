@@ -73,6 +73,8 @@ order.ExportService = new CsvExportService();
 order.Export();
 ```
 
+Related behavioral reference: [Null Object](Null-Object) demonstrates how a default, contract-safe implementation can remove repeated null checks from client workflows.
+
 ## ⚙️ Why This Pattern Helps
 
 The Strategy pattern is useful when:

@@ -78,6 +78,10 @@ public class KitchenService
         Console.WriteLine($"Order {orderId} cancelled.");
     }
 }
+```
+
+Related behavioral reference: [Null Object](Null-Object) provides a fallback implementation that satisfies the same contract as a real object without forcing null checks in every command path.
+
 
 public class OrderCommandManager
 {

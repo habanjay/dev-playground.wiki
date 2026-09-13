@@ -23,27 +23,34 @@ Related behavioral pages: [Strategy](Strategy), [Observer](Observer), [Mediator]
 
 ---
 
-## 4. 🤝 Mediator
+## 4. 🧩 [Null Object](Null-Object)
+Provides a stable default object that satisfies the same contract as a real collaborator and removes the need for repeated null checks.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object).
+
+---
+
+## 5. 🤝 Mediator
 Encapsulates how a set of objects interact, reducing direct dependencies between them.
 
 ---
 
-## 5. ⛓️ Chain of Responsibility
+## 6. ⛓️ Chain of Responsibility
 Passes a request along a chain of handlers until one handles it.
 
 ---
 
-## 6. 🔀 State
+## 7. 🔀 State
 Allows an object to alter its behavior when its internal state changes.
 
 ---
 
-## 7. 📋 Template Method
+## 8. 📋 Template Method
 Defines the skeleton of an algorithm in a base class but lets subclasses override specific steps.
 
 ---
 
-## 8. 🚶 Iterator
+## 9. 🚶 Iterator
 Provides a way to access elements of a collection sequentially without exposing its underlying representation.
 
 ---
