@@ -30,8 +30,10 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 5. 🤝 Mediator
+## 5. 🤝 [Mediator](Mediator)
 Encapsulates how a set of objects interact, reducing direct dependencies between them.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), and [State](State).
 
 ---
 
