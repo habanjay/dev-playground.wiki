@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+  <defs>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --ink: #172033;
+        --muted: #526071;
+        --line: #b8c3d1;
+        --accent: #1f8bcb;
+        --accent2: #8b5cf6;
+        --accent3: #15a18a;
+        --light: #eef6fb;
+      }
+      .title { font: 700 26px 'Segoe UI', Arial, sans-serif; fill: var(--ink); }
+      .subtitle { font: 500 15px 'Segoe UI', Arial, sans-serif; fill: var(--muted); }
+      .label { font: 700 16px 'Segoe UI', Arial, sans-serif; fill: var(--ink); }
+      .small { font: 500 13px 'Segoe UI', Arial, sans-serif; fill: var(--muted); }
+      .box { fill: var(--light); stroke: var(--line); stroke-width: 2; rx: 14; }
+      .box2 { fill: #ffffff; stroke: var(--accent); stroke-width: 2; rx: 14; }
+      .arrow { stroke: var(--accent2); stroke-width: 2; fill: none; marker-end: url(#arrowHead); }
+    </style>
+    <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0,0 8,4 0,8" fill="#8b5cf6" />
+    </marker>
+  </defs>
+  <rect width="900" height="480" fill="#f8fafc" />
+
+  <text x="50" y="55" class="title">Command Pattern</text>
+  <text x="50" y="84" class="subtitle">Encapsulate a request as an object</text>
+
+  <rect x="50" y="120" width="150" height="190" class="box2" />
+  <text x="80" y="160" class="label">Client</text>
+  <text x="80" y="190" class="small">Creates</text>
+  <text x="80" y="212" class="small">PlaceOrder</text>
+  <text x="80" y="234" class="small">command</text>
+
+  <rect x="260" y="120" width="150" height="190" class="box2" />
+  <text x="292" y="160" class="label">Command</text>
+  <text x="286" y="190" class="small">ICommand</text>
+  <text x="286" y="218" class="small">Execute()</text>
+  <text x="286" y="240" class="small">Undo()</text>
+
+  <rect x="470" y="120" width="180" height="190" class="box2" />
+  <text x="502" y="160" class="label">Receiver</text>
+  <text x="502" y="190" class="small">KitchenService</text>
+  <text x="502" y="216" class="small">PlaceOrder</text>
+  <text x="502" y="238" class="small">CancelOrder</text>
+
+  <rect x="700" y="120" width="150" height="190" class="box2" />
+  <text x="722" y="160" class="label">Invoker</text>
+  <text x="722" y="190" class="small">Order</text>
+  <text x="722" y="212" class="small">Command</text>
+  <text x="722" y="234" class="small">Manager</text>
+
+  <path d="M200 215 H260" class="arrow" />
+  <path d="M410 215 H470" class="arrow" />
+  <path d="M650 215 H700" class="arrow" />
+
+  <text x="50" y="360" class="small">Example: UI button → Kitchen command → Order workflow</text>
+</svg>

@@ -31,6 +31,8 @@ Creates new objects by copying an existing object (cloning).
 
 Related creational pages: [Singleton](Singleton), [Builder](Builder).
 
+Cross-category reference: [Command](Command) shows how a request can be represented as an object in the behavioral pattern family.
+
 ---
 
 ## 🗺️ Pattern Selection Guide

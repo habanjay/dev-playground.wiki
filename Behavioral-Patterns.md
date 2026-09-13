@@ -16,8 +16,10 @@ Defines a one‑to‑many dependency so when one object changes state, all depen
 
 ---
 
-## 3. 🎯 Command
+## 3. 🎯 [Command](Command)
 Encapsulates a request as an object, allowing parameterization of clients with different requests.
+
+Related behavioral pages: [Strategy](Strategy), [Observer](Observer), [Mediator](Mediator).
 
 ---
 

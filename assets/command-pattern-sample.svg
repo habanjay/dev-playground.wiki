@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+  <rect width="900" height="480" fill="#fff" />
+  <text x="50" y="50" style="font-family:'Segoe UI';font-size:26px;font-weight:700;fill:#172033">Restaurant ordering flow</text>
+  <text x="50" y="82" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Client → Command → Receiver</text>
+  <rect x="50" y="120" width="150" height="210" rx="12" fill="#eef6fb" stroke="#1f8bcb" />
+  <text x="78" y="155" style="font-family:'Segoe UI';font-size:18px;font-weight:700;fill:#172033">Client</text>
+  <text x="76" y="190" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Click "Place</text>
+  <text x="76" y="212" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Order"</text>
+  <rect x="250" y="120" width="150" height="210" rx="12" fill="#eef6fb" stroke="#8b5cf6" />
+  <text x="278" y="155" style="font-family:'Segoe UI';font-size:18px;font-weight:700;fill:#172033">Command</text>
+  <text x="280" y="190" style="font-family:'Segoe UI';font-size:14px;fill:#526071">PlaceOrder</text>
+  <text x="280" y="212" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Command</text>
+  <rect x="450" y="120" width="170" height="210" rx="12" fill="#eef6fb" stroke="#15a18a" />
+  <text x="478" y="155" style="font-family:'Segoe UI';font-size:18px;font-weight:700;fill:#172033">Receiver</text>
+  <text x="478" y="190" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Kitchen API</text>
+  <text x="478" y="212" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Send Order</text>
+  <text x="478" y="234" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Log It</text>
+  <rect x="680" y="120" width="130" height="210" rx="12" fill="#eef6fb" stroke="#9ca3af" />
+  <text x="705" y="155" style="font-family:'Segoe UI';font-size:18px;font-weight:700;fill:#172033">Invoker</text>
+  <text x="705" y="190" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Order</text>
+  <text x="705" y="212" style="font-family:'Segoe UI';font-size:14px;fill:#526071">Manager</text>
+  <path d="M200 215 L250 215" fill="none" stroke="#8b5cf6" stroke-width="3" />
+  <path d="M400 215 L450 215" fill="none" stroke="#8b5cf6" stroke-width="3" />
+  <path d="M620 215 L680 215" fill="none" stroke="#8b5cf6" stroke-width="3" />
+</svg>
