@@ -25,6 +25,7 @@
                     - [🧾 Specification](Specification)
                     - [🔀 State](State)
                     - [📋 Template Method](Template-Method)
+                    - [🧭 Visitor](Visitor)
             - [🚶 Iterator](Iterator)
             - [🤝 Mediator](Mediator)
             - [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)

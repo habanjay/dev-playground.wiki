@@ -80,7 +80,7 @@ public class KitchenService
 }
 ```
 
-Related behavioral reference: [Null Object](Null-Object) provides a fallback implementation that satisfies the same contract as a real object without forcing null checks in every command path. The [Mediator](Mediator) page explains how a single coordinator can reduce direct object-to-object coupling, and the [Observer](Observer) page shows the relationship between event notification and dependent receivers.
+Related behavioral reference: [Null Object](Null-Object) provides a fallback implementation that satisfies the same contract as a real object without forcing null checks in every command path. The [Mediator](Mediator) page explains how a single coordinator can reduce direct object-to-object coupling, and the [Observer](Observer) page shows the relationship between event notification and dependent receivers. The [Visitor](Visitor) page explains how an operation can be evaluated over an object structure without embedding behavior directly in the elements.
 
 public class OrderCommandManager
 {

@@ -84,7 +84,7 @@ The Strategy pattern is useful when:
 - the algorithm details should stay out of the main object;
 - you want to remove long conditional branches from business code.
 
-The design keeps the `Order` class independent from the concrete code that writes the file. It also makes testing easier because the export behavior can be replaced with a fake or mock implementation. Related behavioral references include [Mediator](Mediator) for centralizing object interaction and [Observer](Observer) for pushing state changes through subscribers.
+The design keeps the `Order` class independent from the concrete code that writes the file. It also makes testing easier because the export behavior can be replaced with a fake or mock implementation. Related behavioral references include [Mediator](Mediator) for centralizing object interaction and [Observer](Observer) for pushing state changes through subscribers. The [Visitor](Visitor) pattern complements this family by separating operations from the objects they traverse.
 
 ## ✅ Benefits
 

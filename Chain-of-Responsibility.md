@@ -91,6 +91,6 @@ There is also a tradeoff. A chain can become difficult to debug when handlers si
 
 ## 🔗 Related Pages
 
-Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), and [State](State).
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State), and [Visitor](Visitor).
 
 Related creational pages: [Singleton](Singleton), [Factory](Factory), [Abstract-Factory](Abstract-Factory), [Builder](Builder), and [Prototype](Prototype).

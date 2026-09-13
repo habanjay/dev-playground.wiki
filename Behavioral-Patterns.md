@@ -64,14 +64,21 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 10. �️ [Data Access Patterns](Data-Access)
+## 10. 🧭 [Visitor](Visitor)
+Separates an operation from the elements it visits so new behaviors can be added without modifying the object model directly.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State), [Template Method](Template-Method), and [Visitor](Visitor).
+
+---
+
+## 11. �️ [Data Access Patterns](Data-Access)
 Coordinates repository, unit of work, and lazy-loading strategies to keep persistence concerns behind a stable abstraction.
 
 Related data access and behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Data Access Patterns](Data-Access).
 
 ---
 
-## 11. �🚶 Iterator
+## 12. �🚶 Iterator
 Provides a way to access elements of a collection sequentially without exposing its underlying representation.
 
 ---

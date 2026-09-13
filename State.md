@@ -112,6 +112,6 @@ This focus creates better separation of concerns. A new lifecycle state can be i
 
 ## 🔗 Related Pages
 
-Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), and [Specification](Specification).
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), and [Visitor](Visitor).
 
 Related creational pages: [Singleton](Singleton), [Factory](Factory), [Abstract-Factory](Abstract-Factory), [Builder](Builder), and [Prototype](Prototype).
