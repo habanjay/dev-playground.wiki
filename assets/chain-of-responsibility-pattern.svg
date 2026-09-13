@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 30px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 18px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 14px Arial, sans-serif; fill: #475569; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; rx: 12; }
+      .request { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .handler { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; }
+      .service { fill: #fef3c7; stroke: #d97706; stroke-width: 2; }
+      .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="420" />
+  <text class="title" x="34" y="45">Chain of Responsibility</text>
+
+  <!-- Request box -->
+  <rect class="box request" x="70" y="120" width="190" height="160" rx="12" />
+  <text class="label" x="105" y="160">Client</text>
+  <text class="small" x="105" y="190">Order Request</text>
+  <text class="small" x="105" y="220">Create Checkout</text>
+  <text class="small" x="105" y="250">Workflow</text>
+
+  <!-- Handler chain boxes -->
+  <rect class="box handler" x="310" y="80" width="150" height="60" rx="12" />
+  <text class="label" x="325" y="118">Risk Handler</text>
+
+  <rect class="box handler" x="310" y="160" width="150" height="60" rx="12" />
+  <text class="label" x="325" y="198">Inventory Handler</text>
+
+  <rect class="box handler" x="310" y="240" width="150" height="60" rx="12" />
+  <text class="label" x="325" y="278">Payment Handler</text>
+
+  <!-- Service box -->
+  <rect class="box service" x="610" y="120" width="190" height="160" rx="12" />
+  <text class="label" x="645" y="165">Order Service</text>
+  <text class="small" x="645" y="195">Validate</text>
+  <text class="small" x="645" y="225">Route request</text>
+  <text class="small" x="645" y="250">Continue chain</text>
+
+  <!-- Arrows -->
+  <path class="arrow" d="M260 200 L310 200" />
+  <path class="arrow" d="M460 110 L610 160" />
+  <path class="arrow" d="M460 190 L610 200" />
+  <path class="arrow" d="M460 270 L610 260" />
+</svg>

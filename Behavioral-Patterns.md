@@ -37,8 +37,10 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 6. ⛓️ Chain of Responsibility
+## 6. ⛓️ [Chain of Responsibility](Chain-of-Responsibility)
 Passes a request along a chain of handlers until one handles it.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), and [State](State).
 
 ---
 
