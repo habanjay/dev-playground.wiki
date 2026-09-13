@@ -50,8 +50,10 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 8. 📋 Template Method
+## 8. 📋 [Template Method](Template-Method)
 Defines the skeleton of an algorithm in a base class but lets subclasses override specific steps.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), and [State](State).
 
 ---
 

@@ -24,7 +24,7 @@
                     - [🧩 Null Object](Null-Object)
                     - [🧾 Specification](Specification)
                     - [🔀 State](State)
-            - [📋 Template Method](Template-Method)
+                    - [📋 Template Method](Template-Method)
             - [🚶 Iterator](Iterator)
             - [🤝 Mediator](Mediator)
             - [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)

@@ -14,14 +14,14 @@
 	- Composite
 	- Bridge
 - [Behavioral Patterns](Behavioral-Patterns)
-	- Strategy
-	- Observer
-	- Command
-	- Mediator
-	- Chain of Responsibility
-	- State
-	- Template Method
-	- Iterator
+	- [Strategy](Strategy)
+	- [Observer](Observer)
+	- [Command](Command)
+	- [Mediator](Mediator)
+	- [Chain of Responsibility](Chain-of-Responsibility)
+	- [State](State)
+	- [Template Method](Template-Method)
+	- [Iterator](Iterator)
 
 ## Enterprise Patterns
 - CQRS
