@@ -71,10 +71,17 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 11. �️ [Data Access Patterns](Data-Access)
+## 11. 🧠 [Memento](Memento)
+Captures and externalizes an object's internal state so it can be restored later without violating encapsulation.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State), [Memento](Memento).
+
+---
+
+## 12. �️ [Data Access Patterns](Data-Access)
 Coordinates repository, unit of work, and lazy-loading strategies to keep persistence concerns behind a stable abstraction.
 
-Related data access and behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Data Access Patterns](Data-Access).
+Related data access and behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Memento](Memento), [Data Access Patterns](Data-Access).
 
 ---
 

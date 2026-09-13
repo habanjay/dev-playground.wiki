@@ -30,7 +30,7 @@ The pattern generally contains four roles:
 - **Colleague**: an object that depends on the mediator instead of talking directly to other colleagues.
 - **Concrete Colleague**: the specific participant, such as a kitchen service, inventory service, or payment service.
 
-The important design idea is that the colleagues talk to the mediator, and the mediator decides how to broadcast or route the message.
+The important design idea is that the colleagues talk to the mediator, and the mediator decides how to broadcast or route the message. In a workflow that needs a rollback history, the mediator may coordinate a [Memento](Memento) caretaker as well as the colleague services.
 
 ## 💻 Example Model
 

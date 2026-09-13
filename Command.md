@@ -33,7 +33,7 @@ For example, an order command may carry:
 - Items: Pizza, Coke, Salad
 - Delivery: false
 
-The command object can later be recorded, queued, replayed, or undone. That makes it easier to support consistent business workflows and audit-friendly operations.
+The command object can later be recorded, queued, replayed, or undone. That makes it easier to support consistent business workflows and audit-friendly operations. A [Memento](Memento) snapshot can complement the command history by storing state safely for a restore point.
 
 ## 💻 Example Model
 

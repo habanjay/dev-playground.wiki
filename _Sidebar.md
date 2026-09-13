@@ -20,6 +20,7 @@
                     - [🎯 Command](Command)
                     - [👀 Observer](Observer)
                     - [🤝 Mediator](Mediator)
+                    - [🧠 Memento](Memento)
                     - [⛓️ Chain of Responsibility](Chain-of-Responsibility)
                     - [🧩 Null Object](Null-Object)
                     - [🧾 Specification](Specification)
