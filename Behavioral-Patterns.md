@@ -50,7 +50,14 @@ Defines the skeleton of an algorithm in a base class but lets subclasses overrid
 
 ---
 
-## 9. 🚶 Iterator
+## 9. 🧾 [Specification](Specification)
+Encapsulates a business rule or query predicate as a reusable object that can be evaluated in memory or translated into a repository query.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification).
+
+---
+
+## 10. 🚶 Iterator
 Provides a way to access elements of a collection sequentially without exposing its underlying representation.
 
 ---

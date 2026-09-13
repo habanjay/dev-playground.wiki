@@ -20,6 +20,7 @@
                     - [🎯 Command](Command)
                     - [👀 Observer](Observer)
                     - [🧩 Null Object](Null-Object)
+                    - [🧾 Specification](Specification)
             - [🔀 State](State)
             - [📋 Template Method](Template-Method)
             - [🚶 Iterator](Iterator)
