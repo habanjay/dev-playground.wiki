@@ -70,3 +70,6 @@ See the dedicated pages for each category:
 	- [🚶 Iterator](Iterator)
 	- [⛓️ Chain of Responsibility](Chain-of-Responsibility)
 	- [🤝 Mediator](Mediator)
+- 🗄️ [Data Access Patterns](Data-Access)
+	- [Repository and Unit of Work](Data-Access)
+	- [Lazy Loading](Data-Access)

@@ -1,6 +1,6 @@
 # Data & Persistence
 
-Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) · [Fundamentals](Fundamentals)
+Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) · [Fundamentals](Fundamentals) · [Data Access Patterns](Data-Access)
 
 ## EF Core
 - DbContext lifecycle

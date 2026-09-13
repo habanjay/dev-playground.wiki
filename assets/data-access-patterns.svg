@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 30px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 18px Arial, sans-serif; fill: #334155; }
+      .small { font: 400 14px Arial, sans-serif; fill: #475569; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; rx: 12; }
+      .repo { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .uow { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; }
+      .lazy { fill: #fef3c7; stroke: #d97706; stroke-width: 2; }
+      .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="420" />
+  <text class="title" x="34" y="45">Data Access Patterns</text>
+
+  <rect class="box repo" x="70" y="120" width="210" height="150" rx="12" />
+  <text class="label" x="105" y="160">Repository</text>
+  <text class="small" x="105" y="190">Encapsulates</text>
+  <text class="small" x="105" y="215">data access</text>
+  <text class="small" x="105" y="240">operations</text>
+
+  <rect class="box uow" x="340" y="120" width="210" height="150" rx="12" />
+  <text class="label" x="375" y="160">Unit of Work</text>
+  <text class="small" x="375" y="190">Coordinates</text>
+  <text class="small" x="375" y="215">repositories</text>
+  <text class="small" x="375" y="240">and commits</text>
+
+  <rect class="box lazy" x="610" y="120" width="210" height="150" rx="12" />
+  <text class="label" x="645" y="160">Lazy Loading</text>
+  <text class="small" x="645" y="190">Defers</text>
+  <text class="small" x="645" y="215">expensive</text>
+  <text class="small" x="645" y="240">graph loading</text>
+
+  <path class="arrow" d="M280 195 L340 195" />
+  <path class="arrow" d="M550 195 L610 195" />
+</svg>

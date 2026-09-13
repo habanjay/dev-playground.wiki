@@ -58,7 +58,14 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 10. 🚶 Iterator
+## 10. �️ [Data Access Patterns](Data-Access)
+Coordinates repository, unit of work, and lazy-loading strategies to keep persistence concerns behind a stable abstraction.
+
+Related data access and behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Data Access Patterns](Data-Access).
+
+---
+
+## 11. �🚶 Iterator
 Provides a way to access elements of a collection sequentially without exposing its underlying representation.
 
 ---

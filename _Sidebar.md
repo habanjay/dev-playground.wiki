@@ -35,6 +35,7 @@
                 - [📑 OpenAPI Specification](OpenAPI-Specification)
                 - [🌍 HttpClient in .NET](HttpClient)
     - [🗄️ Data and Persistence](Data-Persistence)
+        - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
     - [🧪 Testing and Quality](Testing-Quality)
     - [🚀 Performance](Performance)
