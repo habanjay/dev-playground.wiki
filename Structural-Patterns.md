@@ -32,7 +32,7 @@ Composes objects into tree structures to represent part‑whole hierarchies.
 ---
 
 ## 6. 🌉 Bridge
-Decouples an abstraction from its implementation so the two can vary independently.
+ Decouples an abstraction from its implementation so the two can vary independently. See [Bridge](Bridge).
 
 ---
 

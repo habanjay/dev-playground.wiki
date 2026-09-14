@@ -18,6 +18,7 @@
                     - [🔌 Adapter](Adapter)
                     - [🎁 Decorator](Decorator)
                     - [🏛️ Facade](Facade)
+                    - [🌉 Bridge](Bridge)
                 - [🔄 Behavioral Patterns](Behavioral-Patterns)
                     - [🧭 Strategy](Strategy)
                     - [🎯 Command](Command)

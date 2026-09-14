@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Bridge pattern structure</title>
+  <desc id="desc">Restaurant menu abstractions connect to independent pricing policy implementations.</desc>
+  <rect width="1200" height="520" fill="#f7faf9"/>
+  <text x="70" y="70" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#123b3a">Bridge pattern</text>
+  <text x="70" y="105" font-family="Segoe UI, sans-serif" font-size="18" fill="#466260">Two dimensions evolve independently through composition</text>
+  <rect x="80" y="170" width="300" height="220" rx="10" fill="#d8f3dc" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="230" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#123b3a">Abstraction</text>
+  <text x="230" y="255" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="#123b3a">RestaurantMenu</text>
+  <rect x="115" y="290" width="230" height="48" rx="7" fill="#ffffff" stroke="#74a892" stroke-width="2"/>
+  <text x="230" y="321" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#123b3a">CalculatePrice()</text>
+  <rect x="820" y="170" width="300" height="220" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="970" y="215" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#172554">Implementor</text>
+  <text x="970" y="255" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="#172554">IPricingPolicy</text>
+  <rect x="855" y="290" width="230" height="48" rx="7" fill="#ffffff" stroke="#60a5fa" stroke-width="2"/>
+  <text x="970" y="321" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#172554">ApplyDiscount()</text>
+  <path d="M380 280 H820" stroke="#f08c46" stroke-width="8"/>
+  <path d="M795 255 L835 280 L795 305" fill="none" stroke="#f08c46" stroke-width="8"/>
+  <text x="600" y="250" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#b45309">composition bridge</text>
+  <text x="600" y="445" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" fill="#466260">StandardMenu + LoyaltyPricing, SeasonalMenu + StandardPricing</text>
+</svg>
