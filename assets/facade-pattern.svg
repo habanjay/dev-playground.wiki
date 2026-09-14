@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Facade pattern diagram</title>
+  <desc id="desc">A client calls a facade, which coordinates inventory, shipping, payment, and order services.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7fbfc; }
+      .client { fill: #0b7285; }
+      .facade { fill: #364fc7; }
+      .service { fill: #fff; stroke: #0b7285; stroke-width: 3; }
+      .label { fill: #fff; font: 700 24px sans-serif; text-anchor: middle; }
+      .service-label { fill: #183b56; font: 600 20px sans-serif; text-anchor: middle; }
+      .arrow { fill: none; stroke: #183b56; stroke-width: 4; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#183b56" />
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="420" rx="18" />
+  <rect class="client" x="45" y="165" width="170" height="90" rx="12" />
+  <text class="label" x="130" y="220">Client</text>
+  <rect class="facade" x="350" y="145" width="260" height="130" rx="14" />
+  <text class="label" x="480" y="220">Checkout Facade</text>
+  <rect class="service" x="745" y="35" width="170" height="62" rx="10" />
+  <text class="service-label" x="830" y="74">Inventory</text>
+  <rect class="service" x="745" y="125" width="170" height="62" rx="10" />
+  <text class="service-label" x="830" y="164">Shipping</text>
+  <rect class="service" x="745" y="215" width="170" height="62" rx="10" />
+  <text class="service-label" x="830" y="254">Payment</text>
+  <rect class="service" x="745" y="305" width="170" height="62" rx="10" />
+  <text class="service-label" x="830" y="344">Order</text>
+  <path class="arrow" d="M215 210 H350" />
+  <path class="arrow" d="M610 210 H690 V66 H745" />
+  <path class="arrow" d="M610 210 H690 V156 H745" />
+  <path class="arrow" d="M610 210 H745" />
+  <path class="arrow" d="M610 210 H690 V336 H745" />
+</svg>

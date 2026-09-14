@@ -16,8 +16,8 @@ Adds new behavior to an object dynamically without modifying its structure.
 
 ---
 
-## 3. 🏛️ Facade
-Provides a simplified interface to a complex subsystem.
+## 3. 🏛️ [Facade](Facade)
+Provides a simplified interface to a complex subsystem and coordinates a focused workflow across its services.
 
 ---
 
