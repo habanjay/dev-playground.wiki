@@ -12,6 +12,8 @@ Entity Framework Core (EF Core) is Microsoft's cross-platform object-relational 
 
 EF Core is a strong default for business applications that need relational persistence, change tracking, migrations, and transactional writes. It does not remove the need to understand databases: query shape, indexes, transactions, concurrency, and provider behavior still matter.
 
+For a practical introduction to modeling, querying, tracking, and migrations, see [EF Core Fundamentals](EF-Core-Fundamentals).
+
 ## 🧱 Core Building Blocks
 
 - **Entity:** A .NET class representing data that EF Core maps to a table or another provider-specific representation.

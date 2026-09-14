@@ -48,6 +48,7 @@
                 - [🌍 HttpClient in .NET](HttpClient)
     - [🗄️ Data and Persistence](Data-Persistence)
         - [🗄️ Entity Framework Core](EF-Core-Overview)
+            - [🗄️ EF Core Fundamentals](EF-Core-Fundamentals)
         - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
     - [🧪 Testing and Quality](Testing-Quality)

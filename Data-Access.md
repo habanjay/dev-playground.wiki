@@ -77,5 +77,6 @@ This arrangement improves maintainability because storage-specific behavior is c
 - Lazy loading: postpones expensive object graph expansion until access.
 
 The data-access story in this repository is closely connected to the broader design-pattern family and to the data-persistence and application architecture pages.
+For the underlying EF Core workflow, see [EF Core Fundamentals](EF-Core-Fundamentals).
 
 Related pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Prototype](Prototype), [Factory](Factory), [Singleton](Singleton), [Builder](Builder), [Abstract-Factory](Abstract-Factory).
