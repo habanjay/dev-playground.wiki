@@ -145,6 +145,7 @@ The Facade pattern gives clients one clear entry point into a complex subsystem.
 ## 🔗 Related Pages
 
 - [Structural Patterns](Structural-Patterns)
+- [Adapter](Adapter)
 - [Decorator](Decorator)
 - [Mediator](Mediator)
 - [Abstract Factory](Abstract-Factory)

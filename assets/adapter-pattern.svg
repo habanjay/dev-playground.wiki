@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Adapter pattern structure</title>
+  <desc id="desc">A client uses a target interface implemented by an adapter that translates calls to an adaptee.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e7f5ff"/>
+      <stop offset="1" stop-color="#d3f9d8"/>
+    </linearGradient>
+    <marker id="arrow" markerHeight="8" markerWidth="8" orient="auto" refX="7" refY="4">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="#f8f9fa"/>
+  <rect x="38" y="38" width="1124" height="344" rx="18" fill="url(#panel)" stroke="#74c0fc" stroke-width="3"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#212529" text-anchor="middle">
+    <text x="600" y="82" font-size="28" font-weight="700">Adapter Pattern</text>
+    <text x="600" y="112" font-size="16">Translate an existing interface into the contract the client expects</text>
+    <rect x="92" y="174" width="220" height="112" rx="12" fill="#fff" stroke="#228be6" stroke-width="3"/>
+    <rect x="490" y="150" width="220" height="160" rx="12" fill="#fff" stroke="#2b8a3e" stroke-width="4"/>
+    <rect x="888" y="174" width="220" height="112" rx="12" fill="#fff" stroke="#f08c00" stroke-width="3"/>
+    <text x="202" y="216" font-size="22" font-weight="700">Client</text>
+    <text x="202" y="246" font-size="16">uses target contract</text>
+    <text x="600" y="210" font-size="22" font-weight="700">Adapter</text>
+    <text x="600" y="240" font-size="16">implements target</text>
+    <text x="600" y="266" font-size="16">translates calls</text>
+    <text x="998" y="216" font-size="22" font-weight="700">Adaptee</text>
+    <text x="998" y="246" font-size="16">existing API</text>
+    <path d="M312 230 H482" fill="none" stroke="#495057" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M718 230 H880" fill="none" stroke="#495057" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="397" y="214" font-size="14">target</text>
+    <text x="800" y="214" font-size="14">translated request</text>
+  </g>
+</svg>

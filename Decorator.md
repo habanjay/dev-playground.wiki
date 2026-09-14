@@ -160,6 +160,7 @@ The Decorator pattern wraps an object with one or more objects that implement th
 ## 🔗 Related Pages
 
 - [Structural Patterns](Structural-Patterns)
+- [Adapter](Adapter)
 - [Facade](Facade)
 - [Strategy](Strategy)
 - [Command](Command)

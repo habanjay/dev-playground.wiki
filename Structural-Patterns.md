@@ -6,7 +6,7 @@ Structural patterns deal with **how classes and objects are composed**. They hel
 
 ---
 
-## 1. 🔌 Adapter
+## 1. 🔌 [Adapter](Adapter)
 Allows incompatible interfaces to work together.
 
 ---

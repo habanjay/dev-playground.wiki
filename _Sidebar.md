@@ -15,6 +15,7 @@
                     - [🧱 Builder](Builder)
                     - [🧬 Prototype](Prototype)
                 - [🧱 Structural Patterns](Structural-Patterns)
+                    - [🔌 Adapter](Adapter)
                     - [🎁 Decorator](Decorator)
                     - [🏛️ Facade](Facade)
                 - [🔄 Behavioral Patterns](Behavioral-Patterns)
