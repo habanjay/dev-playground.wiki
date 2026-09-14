@@ -1,8 +1,8 @@
 # Data & Persistence
 
-Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) · [Fundamentals](Fundamentals) · [Data Access Patterns](Data-Access)
+Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) · [Fundamentals](Fundamentals) · [Data Access Patterns](Data-Access) · [EF Core](EF-Core-Overview)
 
-## EF Core
+## 🗄️ [EF Core](EF-Core-Overview)
 - DbContext lifecycle
 - Migrations
 - Tracking vs NoTracking

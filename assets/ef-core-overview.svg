@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">EF Core application to database flow</title>
+  <desc id="desc">An application uses a DbContext and database provider to translate LINQ queries and persist changes to a database.</desc>
+  <defs>
+    <linearGradient id="app" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b7285"/>
+      <stop offset="1" stop-color="#087f5b"/>
+    </linearGradient>
+    <linearGradient id="context" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#364fc7"/>
+      <stop offset="1" stop-color="#5f3dc4"/>
+    </linearGradient>
+    <linearGradient id="database" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e67700"/>
+      <stop offset="1" stop-color="#d9480f"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#495057"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#f8f9fa"/>
+  <text x="60" y="62" font-family="Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#212529">EF Core data access flow</text>
+  <text x="60" y="96" font-family="Segoe UI, sans-serif" font-size="18" fill="#495057">LINQ and entities stay in application code while the provider handles database-specific work.</text>
+
+  <rect x="70" y="190" width="250" height="190" rx="14" fill="url(#app)"/>
+  <text x="195" y="245" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="white">Application</text>
+  <text x="195" y="290" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">Entities</text>
+  <text x="195" y="322" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">LINQ queries</text>
+  <text x="195" y="354" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">Business rules</text>
+
+  <rect x="475" y="150" width="250" height="270" rx="14" fill="url(#context)"/>
+  <text x="600" y="218" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="white">DbContext</text>
+  <text x="600" y="263" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">Model mapping</text>
+  <text x="600" y="295" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">Change tracking</text>
+  <text x="600" y="327" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">Transactions</text>
+  <text x="600" y="359" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">SaveChanges</text>
+
+  <rect x="880" y="190" width="250" height="190" rx="14" fill="url(#database)"/>
+  <text x="1005" y="245" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="white">Database</text>
+  <text x="1005" y="290" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">SQL Server</text>
+  <text x="1005" y="322" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">PostgreSQL</text>
+  <text x="1005" y="354" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="19" fill="white">SQLite or Cosmos DB</text>
+
+  <line x1="320" y1="285" x2="475" y2="285" stroke="#495057" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="725" y1="285" x2="880" y2="285" stroke="#495057" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="397" y="265" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#495057">C# objects</text>
+  <text x="802" y="265" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#495057">Provider SQL</text>
+
+  <rect x="380" y="475" width="440" height="42" rx="21" fill="#e9ecef"/>
+  <text x="600" y="503" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#343a40">Code-first migrations keep model and schema aligned</text>
+</svg>

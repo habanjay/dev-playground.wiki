@@ -4,7 +4,7 @@
 
 ## 📌 Intent
 
-Data access patterns describe how an application isolates persistence concerns behind a clean boundary. In a typical service or web application, the domain model should not need to know whether data comes from a relational database, an object store, or a file-backed adapter. The repository pattern, unit of work pattern, and lazy loading help keep persistence choices consistent, testable, and easier to evolve.
+Data access patterns describe how an application isolates persistence concerns behind a clean boundary. In a typical service or web application, the domain model should not need to know whether data comes from a relational database, an object store, or a file-backed adapter. The repository pattern, unit of work pattern, and lazy loading help keep persistence choices consistent, testable, and easier to evolve. [EF Core](EF-Core-Overview) provides the DbContext, change tracking, LINQ translation, and migration capabilities often used behind these boundaries.
 
 The major design goal is to move storage and query behavior behind a stable abstraction. That keeps controllers, services, and domain workflows focused on business intent rather than on the mechanics of every database round-trip.
 

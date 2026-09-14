@@ -75,3 +75,4 @@ See the dedicated pages for each category:
 - 🗄️ [Data Access Patterns](Data-Access)
 	- [Repository and Unit of Work](Data-Access)
 	- [Lazy Loading](Data-Access)
+	- [Entity Framework Core](EF-Core-Overview)
