@@ -171,6 +171,7 @@ The Command pattern wraps a request as an object, allowing a client to create a 
 ## 🔗 Related Pages
 
 - [Behavioral Patterns](Behavioral-Patterns)
+- [Flyweight](Flyweight)
 - [Creational Patterns](Creational-Patterns)
 - [Prototype](Prototype)
 - [Strategy](Strategy)

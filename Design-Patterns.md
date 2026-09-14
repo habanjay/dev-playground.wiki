@@ -62,6 +62,7 @@ See the dedicated pages for each category:
 	- [🧱 Builder](Builder)
 - 🧱 [Structural Patterns](Structural-Patterns)  
 	- [🌳 Composite](Composite)
+	- [🪶 Flyweight](Flyweight)
 - 🔄 [Behavioral Patterns](Behavioral-Patterns)
 	- [🧭 Strategy](Strategy)
 	- [🎯 Command](Command)

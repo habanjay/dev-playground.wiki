@@ -1,6 +1,6 @@
 # 🏭 Abstract Factory Pattern
 
-Related: [Factory](Factory) · [Creational Patterns](Creational-Patterns) · [Design Patterns](Design-Patterns)
+Related: [Factory](Factory) · [Flyweight](Flyweight) · [Creational Patterns](Creational-Patterns) · [Design Patterns](Design-Patterns)
 
 The abstract factory pattern creates a family of related products through one interface. Instead of selecting just one object, the client asks a factory for a consistent set of objects that belong together.
 

@@ -1,6 +1,6 @@
 # 🏭 Factory Pattern
 
-Related: [Abstract Factory](Abstract-Factory) · [Creational Patterns](Creational-Patterns) · [Design Patterns](Design-Patterns)
+Related: [Abstract Factory](Abstract-Factory) · [Flyweight](Flyweight) · [Creational Patterns](Creational-Patterns) · [Design Patterns](Design-Patterns)
 
 The factory pattern is a creational pattern that moves object creation into a separate creator so a client can depend on an abstraction instead of a concrete implementation.
 

@@ -21,6 +21,7 @@
                     - [🛡️ Proxy](Proxy)
                     - [🌉 Bridge](Bridge)
                     - [🌳 Composite](Composite)
+                    - [🪶 Flyweight](Flyweight)
                 - [🔄 Behavioral Patterns](Behavioral-Patterns)
                     - [🧭 Strategy](Strategy)
                     - [🎯 Command](Command)

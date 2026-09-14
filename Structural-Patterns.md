@@ -36,6 +36,11 @@ Composes objects into tree structures to represent part‑whole hierarchies.
 
 ---
 
+## 7. 🪶 [Flyweight](Flyweight)
+Shares intrinsic state between many fine-grained objects while supplying contextual state at the point of use.
+
+---
+
 ## 🗺️ Structural Composition at a Glance
 
 ```mermaid
@@ -52,4 +57,6 @@ flowchart TD
 	Composite[Composite] --> Leaf[Leaf objects]
 	Composite --> CompositeChild[Child composites]
 	Abstraction[Abstraction] -. Bridge .-> Implementation[Implementation]
+	Client --> Flyweight[Flyweight]
+	Flyweight --> Shared[Shared intrinsic state]
 ```

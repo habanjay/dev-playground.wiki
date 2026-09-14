@@ -158,6 +158,7 @@ The Prototype pattern uses an existing object as a template and creates new obje
 ## 🔗 Related Pages
 
 - [Creational Patterns](Creational-Patterns)
+- [Flyweight](Flyweight)
 - [Singleton](Singleton)
 - [Builder](Builder)
 - [Design Patterns](Design-Patterns)
