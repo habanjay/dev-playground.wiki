@@ -78,22 +78,24 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 11. 🧠 [Memento](Memento)
+## 11. 🧭 [Iterator](Iterator)
+Provides sequential access to aggregate elements without exposing the aggregate's internal representation.
+
+Related behavioral pages: [Strategy](Strategy), [Command](Command), [Mediator](Mediator), [Visitor](Visitor), and [Memento](Memento).
+
+---
+
+## 12. 🧠 [Memento](Memento)
 Captures and externalizes an object's internal state so it can be restored later without violating encapsulation.
 
 Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State), [Memento](Memento).
 
 ---
 
-## 12. �️ [Data Access Patterns](Data-Access)
+## 13. �️ [Data Access Patterns](Data-Access)
 Coordinates repository, unit of work, and lazy-loading strategies to keep persistence concerns behind a stable abstraction.
 
 Related data access and behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Memento](Memento), [Data Access Patterns](Data-Access).
-
----
-
-## 12. �🚶 Iterator
-Provides a way to access elements of a collection sequentially without exposing its underlying representation.
 
 ---
 

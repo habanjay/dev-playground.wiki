@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Iterator pattern structure</title>
+  <desc id="description">A client creates an iterator from an aggregate and uses it to traverse ordered elements.</desc>
+  <rect width="1200" height="420" fill="#f7faf9"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <text x="600" y="48" font-size="28" font-weight="700" fill="#123b3a">Iterator pattern</text>
+    <rect x="70" y="150" width="220" height="110" rx="12" fill="#d9f0ec" stroke="#0b7285" stroke-width="3"/>
+    <text x="180" y="198" font-size="23" font-weight="700" fill="#123b3a">Client</text>
+    <text x="180" y="232" font-size="16" fill="#315b59">traverses items</text>
+    <rect x="490" y="150" width="220" height="110" rx="12" fill="#fff0cc" stroke="#d08c00" stroke-width="3"/>
+    <text x="600" y="198" font-size="23" font-weight="700" fill="#5b4100">Iterator</text>
+    <text x="600" y="232" font-size="16" fill="#725b1e">stores position</text>
+    <rect x="910" y="150" width="220" height="110" rx="12" fill="#e5e7eb" stroke="#52606d" stroke-width="3"/>
+    <text x="1020" y="198" font-size="23" font-weight="700" fill="#263238">Aggregate</text>
+    <text x="1020" y="232" font-size="16" fill="#52606d">owns elements</text>
+    <path d="M290 205h190M710 205h190" stroke="#123b3a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <text x="390" y="180" font-size="15" fill="#315b59">CreateIterator()</text>
+    <text x="810" y="180" font-size="15" fill="#315b59">Next / Current</text>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#123b3a"/>
+    </marker>
+  </defs>
+</svg>

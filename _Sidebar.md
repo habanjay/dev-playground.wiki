@@ -28,7 +28,7 @@
                     - [🔀 State](State)
                     - [📋 Template Method](Template-Method)
                     - [🧭 Visitor](Visitor)
-            - [🚶 Iterator](Iterator)
+                    - [🚶 Iterator](Iterator)
             - [🤝 Mediator](Mediator)
             - [🏢 Enterprise Patterns](Patterns-Architecture#enterprise-patterns)
                 - [⚡ Circuit Breaker](Circuit-Breaker)
