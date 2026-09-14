@@ -135,7 +135,7 @@ Trade-offs:
 
 - **Adapter** changes an existing interface so one object can work with another. Facade defines a simpler interface for an entire subsystem.
 - **Mediator** coordinates communication between collaborating objects. Facade primarily shields clients from subsystem complexity.
-- **Proxy** controls access to one subject, often for caching, security, or lazy loading. Facade groups operations across multiple services.
+- **Proxy** controls access to one subject, often for caching, security, or lazy loading; see [Proxy](Proxy). Facade groups operations across multiple services.
 - [Abstract Factory](Abstract-Factory) can create compatible subsystem objects, while Facade provides a convenient way to use them.
 
 ## 📝 Summary

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Proxy pattern structure</title>
+  <desc id="desc">A client calls a proxy, which controls access to a real subject through a shared subject contract.</desc>
+  <defs>
+    <style>
+      .background { fill: #f4f7f8; }
+      .panel { fill: #ffffff; stroke: #0b7285; stroke-width: 3; }
+      .accent { fill: #e6fcf5; stroke: #087f5b; stroke-width: 3; }
+      .text { fill: #183642; font: 600 24px sans-serif; text-anchor: middle; }
+      .small { fill: #48656f; font: 18px sans-serif; text-anchor: middle; }
+      .line { fill: none; stroke: #364fc7; stroke-width: 4; marker-end: url(#arrow); }
+      .dashed { fill: none; stroke: #0b7285; stroke-width: 3; stroke-dasharray: 10 8; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#364fc7" />
+    </marker>
+  </defs>
+  <rect class="background" width="960" height="360" rx="18" />
+  <rect class="panel" x="45" y="130" width="180" height="100" rx="12" />
+  <text class="text" x="135" y="174">Client</text>
+  <text class="small" x="135" y="204">depends on Subject</text>
+  <rect class="accent" x="335" y="85" width="250" height="190" rx="12" />
+  <text class="text" x="460" y="130">Proxy</text>
+  <text class="small" x="460" y="162">authorization</text>
+  <text class="small" x="460" y="188">caching or transport</text>
+  <text class="small" x="460" y="230">same Subject contract</text>
+  <rect class="panel" x="735" y="130" width="180" height="100" rx="12" />
+  <text class="text" x="825" y="174">Real Subject</text>
+  <text class="small" x="825" y="204">performs the work</text>
+  <path class="line" d="M 225 180 H 335" />
+  <path class="line" d="M 585 180 H 735" />
+  <path class="dashed" d="M 335 310 H 735" />
+  <text class="small" x="535" y="340">Subject: shared interface or base type</text>
+</svg>

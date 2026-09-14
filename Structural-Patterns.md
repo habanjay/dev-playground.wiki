@@ -21,7 +21,7 @@ Provides a simplified interface to a complex subsystem and coordinates a focused
 
 ---
 
-## 4. 🛡️ Proxy
+## 4. 🛡️ [Proxy](Proxy)
 Provides a surrogate or placeholder for another object to control access to it.
 
 ---

@@ -18,6 +18,7 @@
                     - [🔌 Adapter](Adapter)
                     - [🎁 Decorator](Decorator)
                     - [🏛️ Facade](Facade)
+                    - [🛡️ Proxy](Proxy)
                     - [🌉 Bridge](Bridge)
                     - [🌳 Composite](Composite)
                 - [🔄 Behavioral Patterns](Behavioral-Patterns)

@@ -160,7 +160,7 @@ Trade-offs:
 
 - **Decorator** preserves an object's interface and adds responsibilities; [Decorator](Decorator) is useful for logging, authorization, caching, and metrics around an operation.
 - **Facade** presents a simpler interface over several subsystem services; [Facade](Facade) focuses on workflow coordination rather than translating one incompatible interface.
-- **Proxy** controls access to an object while usually preserving its interface.
+- **Proxy** controls access to an object while usually preserving its interface; see [Proxy](Proxy).
 - **Bridge** separates an abstraction from its implementation so both can vary independently.
 - **Strategy** selects interchangeable behavior; [Strategy](Strategy) may be used with an adapter when the application chooses among several adapted providers.
 

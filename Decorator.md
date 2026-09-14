@@ -149,7 +149,7 @@ Trade-offs:
 
 - **Adapter** changes an object's interface so it can work with a client; Decorator preserves the interface and changes responsibilities.
 - **Facade** provides one simplified entry point to a subsystem; Decorator wraps one component contract.
-- **Proxy** controls access to an object, often for security or lazy loading; Decorator primarily adds responsibilities, although their structures can look similar.
+- **Proxy** controls access to an object, often for security or lazy loading; [Proxy](Proxy) primarily controls access, although the structures can look similar.
 - **Composite** represents part-whole hierarchies; Decorator normally contains one wrapped component.
 - **Strategy** changes an object's internal algorithm; Decorator changes the object's outer behavior around an operation.
 
