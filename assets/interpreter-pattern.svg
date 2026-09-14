@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Interpreter pattern expression tree</title>
+  <desc id="desc">A shipment rule context is evaluated by an And expression containing destination and maximum weight terminal expressions.</desc>
+  <rect width="960" height="360" fill="#f7faf9"/>
+  <path d="M480 88v56M280 200v48M680 200v48M480 144H280M480 144h200" stroke="#0b7285" stroke-width="4"/>
+  <rect x="360" y="32" width="240" height="56" rx="8" fill="#0b7285"/>
+  <text x="480" y="67" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="24" fill="white">AndExpression</text>
+  <rect x="120" y="248" width="320" height="64" rx="8" fill="#d8f3dc" stroke="#2d6a4f" stroke-width="2"/>
+  <text x="280" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="20" fill="#1b4332">DestinationExpression</text>
+  <text x="280" y="300" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#1b4332">destination == "CA"</text>
+  <rect x="520" y="248" width="320" height="64" rx="8" fill="#d8f3dc" stroke="#2d6a4f" stroke-width="2"/>
+  <text x="680" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="20" fill="#1b4332">MaximumWeightExpression</text>
+  <text x="680" y="300" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#1b4332">weight &lt;= 20 kg</text>
+  <rect x="24" y="24" width="220" height="48" rx="8" fill="#ffd166"/>
+  <text x="134" y="54" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" fill="#3d2b00">ShipmentContext</text>
+  <text x="480" y="350" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" fill="#31525b">Client builds the tree, then interprets it against shared context</text>
+</svg>

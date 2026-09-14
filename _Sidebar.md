@@ -27,6 +27,7 @@
                     - [🧠 Rules Engine](Rules-Engine-Pattern)
                     - [🔀 State](State)
                     - [📋 Template Method](Template-Method)
+                    - [🧠 Interpreter](Interpreter)
                     - [🧭 Visitor](Visitor)
                     - [🚶 Iterator](Iterator)
             - [🤝 Mediator](Mediator)

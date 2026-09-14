@@ -99,6 +99,13 @@ Related data access and behavioral pages: [Strategy](Strategy), [Command](Comman
 
 ---
 
+## 14. 🧠 [Interpreter](Interpreter)
+Defines a grammar for a small language and represents its rules as an expression tree that can interpret a sentence.
+
+Related behavioral pages: [Specification](Specification), [Rules Engine](Rules-Engine-Pattern), [Strategy](Strategy), [Command](Command), [Iterator](Iterator), and [Visitor](Visitor).
+
+---
+
 ## 🗺️ Behavioral Patterns at a Glance
 
 ```mermaid
