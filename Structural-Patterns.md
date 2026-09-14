@@ -11,7 +11,7 @@ Allows incompatible interfaces to work together.
 
 ---
 
-## 2. 🎁 Decorator
+## 2. 🎁 [Decorator](Decorator)
 Adds new behavior to an object dynamically without modifying its structure.
 
 ---
