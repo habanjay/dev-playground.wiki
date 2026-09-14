@@ -78,5 +78,6 @@ This arrangement improves maintainability because storage-specific behavior is c
 
 The data-access story in this repository is closely connected to the broader design-pattern family and to the data-persistence and application architecture pages.
 For the underlying EF Core workflow, see [EF Core Fundamentals](EF-Core-Fundamentals) and [EF Core 10](EF-Core-10).
+For bulk operations, query shaping, raw SQL, tracking, and query diagnostics, see [EF Core Interactions and Performance](EF-Core-10-Interactions-and-Performance).
 
 Related pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Specification](Specification), [State](State), [Prototype](Prototype), [Factory](Factory), [Singleton](Singleton), [Builder](Builder), [Abstract-Factory](Abstract-Factory).

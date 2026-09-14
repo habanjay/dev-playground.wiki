@@ -50,6 +50,7 @@
         - [🗄️ Entity Framework Core](EF-Core-Overview)
             - [🗄️ EF Core Fundamentals](EF-Core-Fundamentals)
             - [🗄️ EF Core 10](EF-Core-10)
+            - [⚡ EF Core Interactions and Performance](EF-Core-10-Interactions-and-Performance)
         - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
     - [🧪 Testing and Quality](Testing-Quality)

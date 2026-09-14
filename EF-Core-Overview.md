@@ -14,6 +14,7 @@ EF Core is a strong default for business applications that need relational persi
 
 For a practical introduction to modeling, querying, tracking, and migrations, see [EF Core Fundamentals](EF-Core-Fundamentals).
 For a .NET 10 checkout-focused workflow, see [EF Core 10](EF-Core-10).
+For set-based operations, query shaping, transactions, concurrency, raw SQL, and diagnostics, see [EF Core Interactions and Performance](EF-Core-10-Interactions-and-Performance).
 
 ## 🧱 Core Building Blocks
 
