@@ -26,9 +26,15 @@ Follow these rules exactly:
    - [_Sidebar.md](_Sidebar)
    - [_Footer.md](_Footer)
    - Pattern group landing pages such as [Behavioral-Patterns](Behavioral-Patterns) and [Creational-Patterns](Creational-Patterns)
+   - For EF Core, database, persistence, or data-access topics, update the appropriate database pages as well:
+     - [EF-Core-Overview](EF-Core-Overview) for EF Core APIs, providers, migrations, tracking, queries, or configuration
+     - [Data-Persistence](Data-Persistence) for database schema, migrations, deployment, transactions, or persistence concerns
+     - [Data-Access](Data-Access) for repositories, units of work, query boundaries, or data-access patterns
+   - When the article introduces a database or schema change, add a concise related-page reference and update the relevant database page with the new concept, link, or example. Do not add unrelated database links or duplicate content.
 10. Add cross-links from related pages where appropriate so the article is discoverable by topic family, for example:
    - Creational pages: [Singleton](Singleton), [Factory](Factory), [Abstract-Factory](Abstract-Factory), [Builder](Builder), and [Prototype](Prototype)
    - Behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator)
+   - Database and persistence pages: [EF-Core-Overview](EF-Core-Overview), [Data-Persistence](Data-Persistence), and [Data-Access](Data-Access)
 11. Preserve the repository’s wiki formatting conventions, including Markdown headings, bold text, code fences, badges, emojis, and related page references.
 12. The output should be a clean markdown page that looks like an article in a technical wiki, not a hand-written demo walkthrough.
 
@@ -39,6 +45,7 @@ When producing the revised article:
 - Ensure the examples are broadly understandable to a technical audience.
 - Include at least one visual icon and one image example consistent with the style already shown in [Prototype](Prototype).
 - Add a link to the new article from the navigation and related pattern pages in the current repository.
+- For EF Core or database-related articles, also update the relevant pages among [EF-Core-Overview](EF-Core-Overview), [Data-Persistence](Data-Persistence), and [Data-Access](Data-Access), including migration or schema references when the article changes database behavior.
 
 Expected result:
 
