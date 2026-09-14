@@ -26,7 +26,7 @@ Provides a surrogate or placeholder for another object to control access to it.
 
 ---
 
-## 5. 🌳 Composite
+## 5. 🌳 [Composite](Composite)
 Composes objects into tree structures to represent part‑whole hierarchies.
 
 ---

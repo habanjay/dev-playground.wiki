@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" role="img" aria-labelledby="title desc">
+  <title id="title">Composite pattern tree diagram</title>
+  <desc id="desc">A catalog category composite contains products and nested categories.</desc>
+  <defs>
+    <style>
+      .label { font: 600 18px system-ui, sans-serif; fill: #17324d; }
+      .small { font: 500 15px system-ui, sans-serif; fill: #416078; }
+      .line { stroke: #4f7f95; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect width="920" height="360" rx="18" fill="#f4f8f6"/>
+  <text x="36" y="42" class="label">E-commerce catalog</text>
+  <text x="36" y="68" class="small">One component contract, nested composites</text>
+
+  <path d="M460 126 V164 M460 164 H220 V202 M460 164 H460 V202 M460 164 H700 V202" class="line" fill="none"/>
+  <path d="M220 258 V296 M220 258 H110 V296 M220 258 H330 V296" class="line" fill="none"/>
+
+  <rect x="370" y="88" width="180" height="54" rx="10" fill="#d3eadf" stroke="#2f765f" stroke-width="2"/>
+  <text x="460" y="121" text-anchor="middle" class="label">Home (Composite)</text>
+
+  <rect x="130" y="202" width="180" height="54" rx="10" fill="#d3eadf" stroke="#2f765f" stroke-width="2"/>
+  <text x="220" y="235" text-anchor="middle" class="label">Furniture</text>
+  <rect x="370" y="202" width="180" height="54" rx="10" fill="#fff0c7" stroke="#c58b28" stroke-width="2"/>
+  <text x="460" y="235" text-anchor="middle" class="label">Desk Lamp (Leaf)</text>
+  <rect x="610" y="202" width="180" height="54" rx="10" fill="#d3eadf" stroke="#2f765f" stroke-width="2"/>
+  <text x="700" y="235" text-anchor="middle" class="label">Lighting</text>
+
+  <rect x="20" y="296" width="180" height="44" rx="10" fill="#fff0c7" stroke="#c58b28" stroke-width="2"/>
+  <text x="110" y="323" text-anchor="middle" class="small">Sofa (Leaf)</text>
+  <rect x="240" y="296" width="180" height="44" rx="10" fill="#fff0c7" stroke="#c58b28" stroke-width="2"/>
+  <text x="330" y="323" text-anchor="middle" class="small">Bookshelf (Leaf)</text>
+  <text x="700" y="280" text-anchor="middle" class="small">More child components...</text>
+</svg>

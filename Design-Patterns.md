@@ -61,6 +61,7 @@ See the dedicated pages for each category:
 	- [🏭 Abstract Factory](Abstract-Factory)
 	- [🧱 Builder](Builder)
 - 🧱 [Structural Patterns](Structural-Patterns)  
+	- [🌳 Composite](Composite)
 - 🔄 [Behavioral Patterns](Behavioral-Patterns)
 	- [🧭 Strategy](Strategy)
 	- [🎯 Command](Command)

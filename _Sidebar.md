@@ -19,6 +19,7 @@
                     - [🎁 Decorator](Decorator)
                     - [🏛️ Facade](Facade)
                     - [🌉 Bridge](Bridge)
+                    - [🌳 Composite](Composite)
                 - [🔄 Behavioral Patterns](Behavioral-Patterns)
                     - [🧭 Strategy](Strategy)
                     - [🎯 Command](Command)

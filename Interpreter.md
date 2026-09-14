@@ -31,7 +31,7 @@ The pattern typically has four collaborators:
 - **Non-terminal Expression:** combines other expressions, often recursively, such as `AND` or `OR`.
 - **Context:** contains the input values and any state shared during interpretation.
 
-The client builds the expression tree and invokes the root expression. The tree is an instance of the [Composite](Structural-Patterns) idea: leaf nodes interpret values, while composite nodes interpret their children.
+The client builds the expression tree and invokes the root expression. The tree is an instance of the [Composite](Composite) pattern: leaf nodes interpret values, while composite nodes interpret their children.
 
 ## 💻 Code Example
 
