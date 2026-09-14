@@ -8,6 +8,8 @@ Data access patterns describe how an application isolates persistence concerns b
 
 The major design goal is to move storage and query behavior behind a stable abstraction. That keeps controllers, services, and domain workflows focused on business intent rather than on the mechanics of every database round-trip.
 
+For EF Core architecture, migrations, least-privilege credentials, testing boundaries, and query performance, see [EF Core Best Practices](EF-Core-Best-Practices).
+
 ## 🍽️ Real-World Scenario: E-Commerce Checkout
 
 A regional e-commerce platform needs to process an order in a consistent workflow. During checkout, the application must:

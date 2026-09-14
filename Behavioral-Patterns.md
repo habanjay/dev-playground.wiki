@@ -104,6 +104,8 @@ Defines a grammar for a small language and represents its rules as an expression
 
 Related behavioral pages: [Specification](Specification), [Rules Engine](Rules-Engine-Pattern), [Strategy](Strategy), [Command](Command), [Iterator](Iterator), and [Visitor](Visitor).
 
+Cross-category reference: [EF Core Best Practices](EF-Core-Best-Practices) applies query, command, testing, and dependency-boundary practices to a data-centric application.
+
 ---
 
 ## 🗺️ Behavioral Patterns at a Glance
