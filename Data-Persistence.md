@@ -4,6 +4,7 @@ Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) ·
 
 ## 🗄️ [EF Core](EF-Core-Overview)
 - [EF Core Fundamentals](EF-Core-Fundamentals)
+- [EF Core 10](EF-Core-10)
 - DbContext lifecycle
 - Migrations
 - Tracking vs NoTracking

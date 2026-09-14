@@ -84,6 +84,43 @@ public sealed class StoreContext(DbContextOptions<StoreContext> options)
 }
 ```
 
+## 🔗 Relationships and Constraints
+
+EF Core can infer many relationships from navigation properties and foreign-key naming conventions. Configure the relationship explicitly when the database contract, delete behavior, or requiredness matters.
+
+```csharp
+public sealed class Order
+{
+    public int Id { get; set; }
+    public int CustomerId { get; set; }
+    public Customer Customer { get; set; } = null!;
+    public ICollection<OrderLine> Lines { get; set; } = [];
+}
+
+public sealed class OrderLine
+{
+    public int Id { get; set; }
+    public int OrderId { get; set; }
+    public int ProductId { get; set; }
+    public int Quantity { get; set; }
+}
+
+protected override void OnModelCreating(ModelBuilder modelBuilder)
+{
+    modelBuilder.Entity<Order>()
+        .HasMany(order => order.Lines)
+        .WithOne()
+        .HasForeignKey(line => line.OrderId)
+        .OnDelete(DeleteBehavior.Cascade);
+
+    modelBuilder.Entity<OrderLine>()
+        .Property(line => line.Quantity)
+        .IsRequired();
+}
+```
+
+Use cascade delete only when the dependent rows have no independent business meaning. For shared records such as customers or products, a restricted delete or a soft-delete policy is usually safer.
+
 Register the context through dependency injection and keep the connection string outside the model. A web application commonly uses one context per request:
 
 ```csharp
@@ -111,6 +148,23 @@ var availableProducts = await context.Products
 
 Use `AsNoTracking` for read-only results. Prefer projection and pagination over loading a complete entity graph when the caller needs only a list view.
 
+Common query operators map naturally to database operations:
+
+```csharp
+var order = await context.Orders
+    .Include(item => item.Lines)
+    .SingleOrDefaultAsync(item => item.Id == orderId, cancellationToken);
+
+var hasAvailableStock = await context.Products
+    .AnyAsync(item => item.Id == productId && item.StockQuantity >= quantity,
+        cancellationToken);
+
+var totalProducts = await context.Products
+    .CountAsync(cancellationToken);
+```
+
+`Include` loads related entities into the result graph. Use it when the caller needs those objects; use a projection when the caller needs a smaller response.
+
 ## 💾 Tracking and Saving
 
 The change tracker records states such as `Added`, `Modified`, `Deleted`, and `Unchanged`. When `SaveChangesAsync` runs, EF Core generates the corresponding commands, sends them through the provider, and updates generated keys on the in-memory entities.
@@ -132,6 +186,26 @@ await context.SaveChangesAsync(cancellationToken);
 
 For disconnected applications, attach entities deliberately and set their intended state. Do not use bulk operations such as `ExecuteUpdate` or `ExecuteDelete` on entities that the same context is already tracking; the change tracker will not know about those database changes.
 
+Adding, updating, and deleting follow the same pattern: change the context state, then save once.
+
+```csharp
+var product = new Product
+{
+    Name = "Wireless keyboard",
+    Price = 79.99m,
+    StockQuantity = 25
+};
+
+context.Products.Add(product);
+await context.SaveChangesAsync(cancellationToken);
+
+product.Price = 74.99m;
+context.Products.Remove(product);
+await context.SaveChangesAsync(cancellationToken);
+```
+
+The generated key is available on `product` after the first save. In a real workflow, validate the entity before adding it and avoid deleting an entity merely because it is absent from an update payload.
+
 ## 🧭 Migrations and Schema Evolution
 
 In a code-first workflow, migrations record the difference between the current model and the previous model. They should be reviewed as source code and treated as deployable database artifacts, especially when a change may remove or transform data.
@@ -143,6 +217,21 @@ dotnet ef database update
 ```
 
 Use `database update` for controlled development environments. For production, an idempotent SQL script or an approved deployment process usually provides better visibility and rollback planning. See [Data-Persistence](Data-Persistence) for the broader schema, transaction, and deployment concerns.
+
+Seed stable reference data with `HasData` when the values are part of the schema contract:
+
+```csharp
+modelBuilder.Entity<Product>().HasData(
+    new Product
+    {
+        Id = 1,
+        Name = "Standard delivery",
+        Price = 4.99m,
+        StockQuantity = 1_000
+    });
+```
+
+Seed data becomes part of a migration. Use an application startup task instead when the data depends on runtime services, generated identifiers, or the current environment.
 
 ## 🧠 Practical Guidance
 
