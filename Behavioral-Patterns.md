@@ -64,7 +64,14 @@ Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](O
 
 ---
 
-## 10. 🧭 [Visitor](Visitor)
+## 10. 🧠 [Rules Engine](Rules-Engine-Pattern)
+Evaluates a collection of focused business rules against a context and combines their results using an explicit policy.
+
+Related behavioral pages: [Specification](Specification), [Strategy](Strategy), [Command](Command), [Mediator](Mediator), and [Chain of Responsibility](Chain-of-Responsibility).
+
+---
+
+## 11. 🧭 [Visitor](Visitor)
 Separates an operation from the elements it visits so new behaviors can be added without modifying the object model directly.
 
 Related behavioral pages: [Strategy](Strategy), [Command](Command), [Observer](Observer), [Mediator](Mediator), [Null Object](Null-Object), [Specification](Specification), [State](State), [Template Method](Template-Method), and [Visitor](Visitor).

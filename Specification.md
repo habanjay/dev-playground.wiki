@@ -87,6 +87,6 @@ This makes the pattern especially useful for search screens and workflows where 
 
 ## 🔗 Related Pattern Context
 
-The Specification pattern is closely connected to the idea of separating business policy from workflow plumbing. It pairs well with validation-focused patterns and pipelines that evaluate rules consistently, such as [Strategy](Strategy), [Command](Command), [Null Object](Null-Object), [Mediator](Mediator), and [Observer](Observer).
+The Specification pattern is closely connected to the idea of separating business policy from workflow plumbing. It pairs well with validation-focused patterns and pipelines that evaluate rules consistently, such as [Strategy](Strategy), [Command](Command), [Null Object](Null-Object), [Mediator](Mediator), [Observer](Observer), and [Rules Engine](Rules-Engine-Pattern).
 
 The central design objective is not to create a generic rule engine. It is to package a specific domain statement into a strongly typed object that can be reasoned about, tested, and reused without leaking query details or business rules across all layers of the application.

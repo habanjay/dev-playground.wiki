@@ -24,6 +24,7 @@
                     - [⛓️ Chain of Responsibility](Chain-of-Responsibility)
                     - [🧩 Null Object](Null-Object)
                     - [🧾 Specification](Specification)
+                    - [🧠 Rules Engine](Rules-Engine-Pattern)
                     - [🔀 State](State)
                     - [📋 Template Method](Template-Method)
                     - [🧭 Visitor](Visitor)
