@@ -109,6 +109,7 @@ Azure Data Factory provides a visual and automatable way to connect data sources
 
 - [Cloud and Deployment](Cloud-Deployment)
 - [Azure Fundamentals](Azure-Fundamentals)
+- [Azure API Management](Azure-API-Management)
 - [Data Persistence](Data-Persistence)
 - [Data Access Patterns](Data-Access)
 - [EF Core Overview](EF-Core-Overview)

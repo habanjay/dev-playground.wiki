@@ -119,3 +119,4 @@ Azure Fundamentals is less about memorizing product names and more about underst
 - [Minimal APIs](Minimal-Api)
 - [Data Persistence](Data-Persistence)
 - [Azure Data Factory](Azure-Data-Factory)
+- [Azure API Management](Azure-API-Management)

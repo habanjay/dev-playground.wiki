@@ -56,6 +56,7 @@
     - [☁️ Cloud and Deployment](Cloud-Deployment)
         - [☁️ Azure Fundamentals](Azure-Fundamentals)
         - [🏭 Azure Data Factory](Azure-Data-Factory)
+        - [🚪 Azure API Management](Azure-API-Management)
     - [🧪 Testing and Quality](Testing-Quality)
     - [🚀 Performance](Performance)
     - [🔐 Security](Security)
