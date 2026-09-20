@@ -54,6 +54,7 @@
             - [🗄️ EF Core Best Practices](EF-Core-Best-Practices)
         - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
+        - [☁️ Azure Fundamentals](Azure-Fundamentals)
     - [🧪 Testing and Quality](Testing-Quality)
     - [🚀 Performance](Performance)
     - [🔐 Security](Security)

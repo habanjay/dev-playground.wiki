@@ -1,5 +1,9 @@
 # Cloud & Deployment
 
+## Azure Fundamentals
+
+- [Azure Fundamentals](Azure-Fundamentals): cloud models, service types, shared responsibility, and core Azure design trade-offs.
+
 ## Azure App Service
 
 ## Azure Functions
