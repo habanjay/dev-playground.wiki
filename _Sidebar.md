@@ -55,6 +55,7 @@
         - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
         - [☁️ Azure Fundamentals](Azure-Fundamentals)
+        - [🏭 Azure Data Factory](Azure-Data-Factory)
     - [🧪 Testing and Quality](Testing-Quality)
     - [🚀 Performance](Performance)
     - [🔐 Security](Security)

@@ -3,6 +3,7 @@
 ## Azure Fundamentals
 
 - [Azure Fundamentals](Azure-Fundamentals): cloud models, service types, shared responsibility, and core Azure design trade-offs.
+- [Azure Data Factory](Azure-Data-Factory): managed pipelines for data movement, transformation orchestration, scheduling, and monitoring.
 
 ## Azure App Service
 

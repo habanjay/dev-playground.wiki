@@ -118,3 +118,4 @@ Azure Fundamentals is less about memorizing product names and more about underst
 - [ASP.NET Core](ASP.NET-Core)
 - [Minimal APIs](Minimal-Api)
 - [Data Persistence](Data-Persistence)
+- [Azure Data Factory](Azure-Data-Factory)

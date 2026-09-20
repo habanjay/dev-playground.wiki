@@ -30,6 +30,11 @@ Follow these rules exactly:
      - [EF-Core-Overview](EF-Core-Overview) for EF Core APIs, providers, migrations, tracking, queries, or configuration
      - [Data-Persistence](Data-Persistence) for database schema, migrations, deployment, transactions, or persistence concerns
      - [Data-Access](Data-Access) for repositories, units of work, query boundaries, or data-access patterns
+   - For Azure or cloud topics, update the cloud and Azure navigation and cross-links:
+     - Always link the article to [Cloud-Deployment](Cloud-Deployment) and [Azure-Fundamentals](Azure-Fundamentals) when Azure is in scope.
+     - Add the article to the Azure section of [_Sidebar.md](_Sidebar), the Azure/cloud links in [_Footer.md](_Footer), and the related-page lists in [Cloud-Deployment](Cloud-Deployment) and [Azure-Fundamentals](Azure-Fundamentals) when appropriate.
+     - Link to every relevant existing Azure sibling page, including [Azure-Data-Factory](Azure-Data-Factory), rather than leaving Azure articles isolated from the cloud topic family.
+     - If the article covers an Azure service, deployment model, identity, storage, monitoring, data movement, or another cloud concern, add concise related-page references to the specific Azure and cloud documents that provide context. Do not add unrelated Azure links or duplicate whole sections.
    - When the article introduces a database or schema change, add a concise related-page reference and update the relevant database page with the new concept, link, or example. Do not add unrelated database links or duplicate content.
 10. Add cross-links from related pages where appropriate so the article is discoverable by topic family, for example:
    - Creational pages: [Singleton](Singleton), [Factory](Factory), [Abstract-Factory](Abstract-Factory), [Builder](Builder), and [Prototype](Prototype)
@@ -45,6 +50,7 @@ When producing the revised article:
 - Ensure the examples are broadly understandable to a technical audience.
 - Include at least one visual icon and one image example consistent with the style already shown in [Prototype](Prototype).
 - Add a link to the new article from the navigation and related pattern pages in the current repository.
+- For Azure articles, link the page through the complete Azure/cloud topic family: [Cloud-Deployment](Cloud-Deployment), [Azure-Fundamentals](Azure-Fundamentals), all relevant existing Azure sibling pages such as [Azure-Data-Factory](Azure-Data-Factory), [_Sidebar.md](_Sidebar.md), and [_Footer.md](_Footer.md).
 - For EF Core or database-related articles, also update the relevant pages among [EF-Core-Overview](EF-Core-Overview), [Data-Persistence](Data-Persistence), and [Data-Access](Data-Access), including migration or schema references when the article changes database behavior.
 
 Expected result:

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 30px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 700 17px Arial, sans-serif; fill: #1e293b; }
+      .small { font: 400 14px Arial, sans-serif; fill: #475569; }
+      .source { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .factory { fill: #dbeafe; stroke: #2563eb; stroke-width: 2; }
+      .target { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; }
+      .trigger { fill: #fef3c7; stroke: #d97706; stroke-width: 2; }
+      .arrow { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1000" height="420" />
+  <text class="title" x="36" y="48">Azure Data Factory Pipeline</text>
+  <rect class="trigger" x="55" y="150" width="165" height="92" rx="12" />
+  <text class="label" x="83" y="185">Trigger</text>
+  <text class="small" x="83" y="211">Schedule or event</text>
+  <rect class="source" x="285" y="105" width="190" height="182" rx="12" />
+  <text class="label" x="318" y="143">Sources</text>
+  <text class="small" x="318" y="175">Azure SQL</text>
+  <text class="small" x="318" y="201">Blob Storage</text>
+  <text class="small" x="318" y="227">SaaS and files</text>
+  <rect class="factory" x="540" y="105" width="190" height="182" rx="12" />
+  <text class="label" x="577" y="143">Pipeline</text>
+  <text class="small" x="577" y="175">Copy activity</text>
+  <text class="small" x="577" y="201">Transform activity</text>
+  <text class="small" x="577" y="227">Control flow</text>
+  <rect class="target" x="795" y="105" width="155" height="182" rx="12" />
+  <text class="label" x="824" y="143">Targets</text>
+  <text class="small" x="824" y="175">Data Lake</text>
+  <text class="small" x="824" y="201">Warehouse</text>
+  <text class="small" x="824" y="227">Analytics</text>
+  <path class="arrow" d="M220 196 H280" />
+  <path class="arrow" d="M475 196 H535" />
+  <path class="arrow" d="M730 196 H790" />
+  <text class="small" x="355" y="350">Linked services define connections</text>
+  <text class="small" x="355" y="374">Datasets describe the data being moved</text>
+</svg>
