@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title description">
+  <title id="title">Creating a Data Pipeline in Azure Data Factory</title>
+  <desc id="description">Dataset, activity, pipeline, and linked service relationships in Azure Data Factory.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#f8fafc" />
+      <stop offset="1" stop-color="#eef4fb" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#16a34a" />
+    </marker>
+    <style>
+      .title { fill: #1e293b; font: 700 27px Arial, sans-serif; }
+      .label { fill: #1e293b; font: 700 18px Arial, sans-serif; }
+      .small { fill: #475569; font: 400 14px Arial, sans-serif; }
+      .box { fill: #dbeafe; stroke: #2563eb; stroke-width: 3; }
+      .arrow { fill: none; stroke: #16a34a; stroke-width: 4; marker-end: url(#arrow); }
+      .dash { fill: none; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 7; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="420" fill="url(#background)" />
+  <text x="26" y="38" class="title">Creating a Data Pipeline in Azure Data Factory</text>
+  <rect x="16" y="58" width="968" height="346" rx="22" fill="#ffffff" fill-opacity=".55" stroke="#cbd5e1" stroke-width="3" />
+
+  <path class="dash" d="M748 92 C900 42, 1004 92, 988 210 C977 302, 870 300, 800 250 C735 204, 770 126, 850 124 C920 122, 959 196, 916 242 C872 287, 788 270, 758 222" />
+
+  <rect class="box" x="60" y="92" width="210" height="88" rx="28" />
+  <text x="165" y="131" text-anchor="middle" class="label">DATASET</text>
+  <text x="165" y="155" text-anchor="middle" class="small">(e.g., table, file)</text>
+  <rect x="52" y="82" width="24" height="27" fill="#0ea5e9" stroke="#0369a1" stroke-width="2" />
+  <path d="M56 88 H72 M56 94 H72 M56 100 H72 M64 83 V108" stroke="#e0f2fe" stroke-width="1" />
+
+  <rect class="box" x="390" y="92" width="210" height="88" rx="28" />
+  <text x="495" y="131" text-anchor="middle" class="label">ACTIVITY</text>
+  <text x="495" y="155" text-anchor="middle" class="small">(e.g., hive, stored procedure,</text>
+  <text x="495" y="171" text-anchor="middle" class="small">copy)</text>
+  <path d="M390 129 l-8 -8 8 -8 8 8 z M382 121 h-13 M390 113 l-6 -13 M390 129 l-6 13 M390 113 l10 -6 M390 129 l10 6" fill="none" stroke="#0284c7" stroke-width="4" />
+
+  <rect class="box" x="730" y="92" width="210" height="88" rx="28" />
+  <text x="835" y="131" text-anchor="middle" class="label">PIPELINE</text>
+  <text x="835" y="155" text-anchor="middle" class="small">(schedule, monitor, manage)</text>
+  <path d="M733 106 h27 v16 h-27 z M760 110 l9 5 -9 5 z" fill="#0ea5e9" stroke="#0369a1" stroke-width="2" />
+
+  <path class="arrow" d="M270 113 H380" />
+  <text x="325" y="99" text-anchor="middle" class="small">Consumes</text>
+  <path class="arrow" d="M390 172 H280" />
+  <text x="325" y="208" text-anchor="middle" class="small">Produces</text>
+  <path class="arrow" d="M730 140 H610" />
+  <text x="670" y="211" text-anchor="middle" class="small">Logical Grouping</text>
+
+  <path class="arrow" d="M165 180 V284" />
+  <text x="42" y="231" class="small">Represents</text>
+  <text x="42" y="249" class="small">Data Item(s)</text>
+  <text x="42" y="267" class="small">Stored In</text>
+
+  <rect class="box" x="60" y="294" width="210" height="88" rx="28" />
+  <text x="165" y="333" text-anchor="middle" class="label">LINKED SERVICE</text>
+  <text x="165" y="357" text-anchor="middle" class="small">(e.g., SQL Server,</text>
+  <text x="165" y="373" text-anchor="middle" class="small">Hadoop cluster)</text>
+  <path d="M62 309 c8 -12 19 -12 27 -4 l-12 12 c-8 8 -18 5 -15 -8 l13 -13 c8 -8 18 -5 15 8" fill="none" stroke="#0284c7" stroke-width="4" />
+
+  <path class="arrow" d="M390 180 V339 H280" />
+  <text x="374" y="317" text-anchor="end" class="small">Runs On</text>
+</svg>

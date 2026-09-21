@@ -1,6 +1,6 @@
 # 🏭 Azure Data Factory
 
-![Azure Data Factory pipeline](assets/azure-data-factory-pipeline.svg)
+![Azure Data Factory pipeline concepts](assets/azure-data-factory-pipeline.svg)
 
 ![Azure](https://img.shields.io/badge/Azure-Data%20Factory-0078D4?logo=microsoftazure&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topic-Data%20Integration-0B7285)
@@ -10,6 +10,53 @@
 Azure Data Factory (ADF) is a managed data-integration service for building, scheduling, and monitoring pipelines. It is particularly useful when a solution must move data between many systems and coordinate transformations without embedding orchestration logic in application code.
 
 ADF pipelines are built from activities. A pipeline can run activities sequentially or in parallel, branch on conditions, wait for dependencies, and invoke external compute such as Azure Databricks. Triggers start a published pipeline manually, on a schedule, or in response to storage and Event Grid events.
+
+## 🧪 Lab: Creating a Data Pipeline
+
+This hands-on lab creates an Azure Data Factory instance, a sample Azure SQL Database, and a Blob Storage account. It then builds and runs a pipeline that copies product data, calls a web endpoint, deletes an input blob, and handles success, failure, and skipped dependencies.
+
+![Azure Data Factory pipeline lab overview](assets/azure-data-factory-pipeline-lab.svg)
+
+### 1. Prepare the Environment
+
+Use an incognito or private browser window and sign in to the Azure portal with the lab account. Use the provided subscription and resource group for each resource.
+
+- **Data Factory:** Create a V2 factory in **East US**, leave Git configuration for later, use a public endpoint, and create the resource after validation passes.
+- **Azure SQL Database:** Create a unique database and server in **East US** with SQL authentication. Choose the Development workload, Basic DTU-based compute with a 0.5-GB data limit, locally redundant backup storage, public connectivity, and the AdventureWorksLT sample database. Allow Azure services and the current client IP to access the server.
+- **Blob Storage:** Create a unique Standard storage account in **East US** with locally redundant storage and public network access. Allow anonymous access on individual containers, create a `delete` container with container-level anonymous read access, and upload `AdventureWorks Sales-2.xlsx` from the lab materials.
+
+Keep the SQL administrator credentials available for creating the linked service. Do not commit lab credentials or passwords to the wiki.
+
+### 2. Build the Copy Activity
+
+Open the new factory in **Azure Data Factory Studio**, choose **Author**, and create a pipeline. Add a Copy data activity and rename it `SQL DB`.
+
+Configure the source as an Azure SQL Database linked service and select the `SalesLT.Product` table from the sample database. Import the schema and preview the data to verify the selected object. Configure an Azure SQL Database sink using the created linked service, enter `SalesLT.Product2` as the table, disable schema import, and enable **Auto create table**.
+
+### 3. Add Dependencies and Cleanup
+
+Add a Web activity and a Delete activity after the copy activity:
+
+- Connect `SQL DB` to the Web activity with a **Completion** dependency. Configure a `GET` request to the lab endpoint supplied in the exercise.
+- Connect `SQL DB` to the Delete activity with a **Success** dependency. Configure the Delete activity to remove files from the Blob Storage `delete` container and disable logging for this lab.
+- Connect the Delete activity's **Skipped** output to a Fail activity. Use a clear failure message such as `The Delete Activity Failed to Run` and a lab-specific error code.
+- Connect the Delete activity's **Failure** output to a second Web activity. Configure a `GET` request to the failure-notification endpoint supplied in the exercise.
+
+The resulting flow demonstrates that a single activity can have separate completion, success, skipped, and failure paths:
+
+```text
+SQL DB Copy
+       |-- completion --> Web notification
+       |-- success -----> Delete blob
+                                                         |-- skipped --> Fail
+                                                         `-- failure --> Web error notification
+```
+
+### 4. Validate, Debug, and Monitor
+
+Select **Validate** and confirm that the pipeline reports no errors. Run **Debug** to execute the unpublished design and inspect each activity in the monitor view. The expected lab result is that the Copy data and Delete activities succeed while the Web activity fails, demonstrating the configured dependency paths and failure handling.
+
+This lab reinforces the main ADF workflow: provision connected services, define datasets, compose activities, make dependencies explicit, and use monitoring to verify both the normal and exceptional paths.
 
 ## 🛒 Real-World Scenario: E-Commerce Order Ingestion
 
