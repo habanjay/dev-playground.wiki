@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Event Grid routing</title>
+  <desc id="desc">A logistics service publishes a shipment event to an Event Grid custom topic, which routes it to three subscriptions and handlers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52606d" />
+    </marker>
+  </defs>
+  <rect width="1200" height="430" fill="#f7fafc" />
+  <text x="55" y="52" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#102a43">Shipment event routing</text>
+  <text x="55" y="82" font-family="Segoe UI, sans-serif" font-size="16" fill="#52606d">One published event, independently managed subscriptions</text>
+  <rect x="55" y="155" width="225" height="112" rx="12" fill="#d9f0ff" stroke="#0078d4" stroke-width="3" />
+  <text x="167" y="201" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#102a43">Carrier API</text>
+  <text x="167" y="230" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#334e68">event producer</text>
+  <line x1="280" y1="211" x2="405" y2="211" stroke="#52606d" stroke-width="3" marker-end="url(#arrow)" />
+  <rect x="405" y="125" width="285" height="172" rx="12" fill="#fff4cc" stroke="#d59b00" stroke-width="3" />
+  <text x="547" y="177" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#102a43">Event Grid topic</text>
+  <text x="547" y="211" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#334e68">ShipmentStatusChanged</text>
+  <text x="547" y="244" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#52606d">filter · retry · dead-letter</text>
+  <line x1="690" y1="165" x2="825" y2="112" stroke="#52606d" stroke-width="3" marker-end="url(#arrow)" />
+  <line x1="690" y1="211" x2="825" y2="211" stroke="#52606d" stroke-width="3" marker-end="url(#arrow)" />
+  <line x1="690" y1="257" x2="825" y2="310" stroke="#52606d" stroke-width="3" marker-end="url(#arrow)" />
+  <rect x="825" y="70" width="310" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="980" y="104" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#102a43">Tracking subscription</text>
+  <text x="980" y="129" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">Azure Function</text>
+  <rect x="825" y="170" width="310" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="980" y="204" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#102a43">Delay subscription</text>
+  <text x="980" y="229" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">Logic App · ShipmentDelayed</text>
+  <rect x="825" y="270" width="310" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="980" y="304" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#102a43">Analytics subscription</text>
+  <text x="980" y="329" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">Data Factory pipeline</text>
+</svg>

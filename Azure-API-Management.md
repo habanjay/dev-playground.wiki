@@ -313,6 +313,8 @@ Azure API Management turns a collection of backend services into a governed API 
 - [Cloud and Deployment](Cloud-Deployment)
 - [Azure Fundamentals](Azure-Fundamentals)
 - [Azure Data Factory](Azure-Data-Factory)
+- [Event-Driven Architecture](Event-Driven-Architecture)
+- [Azure Event Grid](Azure-Event-Grid)
 - [OpenAPI Specification](OpenAPI-Specification)
 - [ASP.NET Core](ASP.NET-Core)
 - [Minimal APIs](Minimal-Api)

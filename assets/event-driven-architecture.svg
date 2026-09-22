@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Event-driven architecture flow</title>
+  <desc id="desc">A producer publishes an event to a broker, which routes it to three independent consumers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4b5563" />
+    </marker>
+  </defs>
+  <rect width="1200" height="420" fill="#f8fafc" />
+  <text x="60" y="58" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#102a43">Event-driven order workflow</text>
+  <text x="60" y="88" font-family="Segoe UI, sans-serif" font-size="16" fill="#52606d">One business fact, many independently scaled reactions</text>
+  <rect x="70" y="160" width="220" height="110" rx="12" fill="#d9f0ff" stroke="#0078d4" stroke-width="3" />
+  <text x="180" y="205" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#102a43">Checkout API</text>
+  <text x="180" y="235" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#334e68">Producer</text>
+  <line x1="290" y1="215" x2="420" y2="215" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)" />
+  <rect x="420" y="140" width="280" height="150" rx="12" fill="#fff4cc" stroke="#d59b00" stroke-width="3" />
+  <text x="560" y="193" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#102a43">Event broker</text>
+  <text x="560" y="225" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#334e68">OrderPlaced</text>
+  <text x="560" y="252" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#52606d">retry · route · retain</text>
+  <line x1="700" y1="190" x2="850" y2="120" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)" />
+  <line x1="700" y1="215" x2="850" y2="215" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)" />
+  <line x1="700" y1="240" x2="850" y2="310" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)" />
+  <rect x="850" y="75" width="270" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="985" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#102a43">Inventory service</text>
+  <text x="985" y="135" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">reserve stock</text>
+  <rect x="850" y="174" width="270" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="985" y="209" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#102a43">Payment service</text>
+  <text x="985" y="234" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">authorize charge</text>
+  <rect x="850" y="273" width="270" height="82" rx="10" fill="#e3f7e8" stroke="#2f855a" stroke-width="2" />
+  <text x="985" y="308" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#102a43">Notification service</text>
+  <text x="985" y="333" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#334e68">send confirmation</text>
+</svg>

@@ -3,6 +3,8 @@
 ## Azure Fundamentals
 
 - [Azure Fundamentals](Azure-Fundamentals): cloud models, service types, shared responsibility, and core Azure design trade-offs.
+- [Event-Driven Architecture](Event-Driven-Architecture): producers, brokers, consumers, event contracts, delivery semantics, and Azure messaging choices.
+- [Azure Event Grid](Azure-Event-Grid): managed event topics, subscriptions, filtering, delivery policies, and serverless handlers.
 - [Azure Data Factory](Azure-Data-Factory): managed pipelines for data movement, transformation orchestration, scheduling, and monitoring.
 - [Azure API Management](Azure-API-Management): managed API gateway, security policies, consumer products, versioning, and developer onboarding.
 

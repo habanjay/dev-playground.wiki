@@ -29,6 +29,7 @@
 - Event Sourcing
 - Outbox
 - Saga
+- [Event-Driven Architecture](Event-Driven-Architecture)
 - [⚡ Circuit Breaker](Circuit-Breaker)
 - Retry
 - Cache-Aside

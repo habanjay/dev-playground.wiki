@@ -55,6 +55,8 @@
         - [🗄️ Data Access Patterns](Data-Access)
     - [☁️ Cloud and Deployment](Cloud-Deployment)
         - [☁️ Azure Fundamentals](Azure-Fundamentals)
+        - [⚡ Event-Driven Architecture](Event-Driven-Architecture)
+        - [⚡ Azure Event Grid](Azure-Event-Grid)
         - [🏭 Azure Data Factory](Azure-Data-Factory)
         - [🚪 Azure API Management](Azure-API-Management)
     - [🧪 Testing and Quality](Testing-Quality)
