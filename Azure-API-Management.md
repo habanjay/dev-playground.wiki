@@ -55,6 +55,99 @@ For identity-aware access, validate OAuth 2.0 or OpenID Connect access tokens is
 
 Subscription keys and bearer tokens can be combined. The token establishes identity and authorization, while the subscription identifies the consuming application and connects it to product quotas and analytics. Use Microsoft Entra ID and Azure role-based access control to govern who can administer APIs; do not confuse management-plane permissions with API consumer permissions.
 
+### Securing an API with a Subscription Key
+
+To protect an API with a subscription key, create or import the API, add it to a product, and require a subscription for that product. APIM then validates the key at the gateway before forwarding the request. Consumers can send the key in the recommended `Ocp-Apim-Subscription-Key` header or in the `subscription-key` query parameter. Prefer the header because query strings are more likely to appear in browser history, proxy logs, and analytics.
+
+Use subscription keys when the main requirement is to identify and meter an application, enforce product-level quotas, or provide simple access for trusted partners and internal consumers. They work well for low-complexity integrations and can be regenerated or rotated without changing the backend API. A subscription key is not proof of a user's identity, does not express user permissions, and should not be the only control for sensitive or public-facing APIs. Combine it with Microsoft Entra ID, mTLS, IP restrictions, or other controls when stronger authentication and authorization are required.
+
+#### Real-World Sample: Logistics Partner Shipment API
+
+Suppose a logistics partner subscribes to a `Partner Shipments` product. The product contains `POST /shipments/status`, requires approval, and allows 1,000 calls per day. The partner receives a primary and secondary key so one key can be rotated without service interruption.
+
+The partner calls the public API with the key in a header:
+
+```http
+POST https://api.contoso.com/partner/shipments/status
+Ocp-Apim-Subscription-Key: <partner-subscription-key>
+Content-Type: application/json
+
+{
+  "trackingNumber": "TRK-10482",
+  "status": "InTransit",
+  "occurredAt": "2026-09-21T10:30:00Z"
+}
+```
+
+The product's subscription requirement rejects missing or invalid keys at the gateway. An API-level policy can add a per-subscription rate limit and avoid forwarding the consumer credential to the backend:
+
+```xml
+<inbound>
+  <base />
+  <rate-limit-by-key calls="60"
+                     renewal-period="60"
+                     counter-key="@(context.Subscription.Key)" />
+  <set-header name="Ocp-Apim-Subscription-Key" exists-action="delete" />
+</inbound>
+```
+
+The backend receives only the business request and can trust that APIM performed the subscription check, while APIM retains the subscription context for quotas, analytics, and key rotation. Store keys in a secret manager, never commit them to source control, avoid logging them, and regenerate a compromised key immediately. For a sensitive shipment operation, require a bearer token as well and authorize the partner application with an appropriate scope such as `shipment.write`.
+
+### Securing an API with OAuth 2.0
+
+OAuth 2.0 lets a client obtain a short-lived access token from an authorization server and present that token to APIM as a bearer credential. APIM validates the token before routing the request to the backend. With Microsoft Entra ID, expose an API application registration, define scopes or app roles, and configure the client application with only the permissions it needs. OAuth 2.0 provides delegated authorization; use OpenID Connect when the client also needs to authenticate an end user.
+
+Use OAuth 2.0 when an API needs identity-aware authorization, per-application permissions, delegated user access, or centralized token lifetime and revocation controls. Use the **client credentials** grant for trusted service-to-service integrations such as a logistics partner's shipment system. Use **authorization code with PKCE** when a user signs in through a browser or mobile application. Do not use a subscription key or an OAuth token as a replacement for the other: a bearer token authorizes the caller, while a subscription identifies the consuming application and supports product-level quotas. For public clients, never embed a client secret.
+
+#### Real-World Sample: Partner Shipment Updates
+
+The logistics partner registers an application in Microsoft Entra ID and receives the `shipment.write` application permission for the API. Its confidential backend uses the client credentials grant to request a token. The client authenticates with a certificate or a secret stored in a managed secret store; the example uses a placeholder secret only to show the protocol:
+
+```http
+POST https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token
+Content-Type: application/x-www-form-urlencoded
+
+client_id=<partner-client-id>&
+client_secret=<partner-client-secret>&
+scope=api%3A%2F%2Flogistics-api%2F.default&
+grant_type=client_credentials
+```
+
+The partner sends the returned access token to APIM, optionally alongside its subscription key:
+
+```http
+POST https://api.contoso.com/partner/shipments/status
+Authorization: Bearer <access-token>
+Ocp-Apim-Subscription-Key: <partner-subscription-key>
+Content-Type: application/json
+
+{
+  "trackingNumber": "TRK-10482",
+  "status": "InTransit"
+}
+```
+
+At the API or operation scope, APIM validates the token's issuer, audience, signature, lifetime, and required permission. For a delegated token, the permission is commonly in the `scp` claim; for a client-credentials token, validate the `roles` claim instead:
+
+```xml
+<validate-jwt header-name="Authorization"
+              failed-validation-httpcode="401"
+              failed-validation-error-message="A valid access token is required."
+              require-scheme="Bearer">
+  <openid-config url="https://login.microsoftonline.com/<tenant-id>/v2.0/.well-known/openid-configuration" />
+  <audiences>
+    <audience>api://logistics-api</audience>
+  </audiences>
+  <required-claims>
+    <claim name="roles">
+      <value>shipment.write</value>
+    </claim>
+  </required-claims>
+</validate-jwt>
+```
+
+Return `401 Unauthorized` when the token is missing, expired, malformed, or issued for another audience. Return `403 Forbidden` when the token is valid but lacks the required scope or role. Validate tokens at the gateway and enforce business authorization again in the backend when the decision depends on domain data. Keep issuer, audience, tenant, and permission values environment-specific; never log access tokens or client credentials.
+
 ## 🧩 Policies and Scope
 
 Policies run at defined points in the gateway pipeline:
@@ -65,6 +158,74 @@ Policies run at defined points in the gateway pipeline:
 - **On error:** provide consistent error handling and diagnostics without leaking sensitive implementation details.
 
 Policy scope is hierarchical. A policy can apply to all APIs, a product, an API, or an operation. Put organization-wide requirements at the broadest appropriate scope and keep endpoint-specific behavior close to the operation it governs. Review inherited policies when diagnosing behavior because a product or all-API policy may affect an operation that appears unconfigured.
+
+### Policy Catalog
+
+APIM provides built-in policies for common gateway concerns. The following list groups the most frequently used policies by purpose; availability can vary by API Management tier and gateway type.
+
+| Area | Policies | Typical use |
+| --- | --- | --- |
+| **Access restriction** | `ip-filter`, `check-header`, `check-query-parameter`, `quota`, `quota-by-key`, `rate-limit`, `rate-limit-by-key` | Restrict callers and enforce quotas or request rates globally or per key. |
+| **Authentication and authorization** | `validate-jwt`, `validate-azure-ad-token`, `authentication-basic`, `authentication-certificate`, `authentication-managed-identity`, `authentication-oauth` | Validate caller credentials or authenticate the gateway to a downstream service. |
+| **Caching** | `cache-lookup`, `cache-store`, `cache-lookup-value`, `cache-store-value`, `cache-remove-value` | Cache responses or manage named values for lower latency and reduced backend load. |
+| **Cross-domain and browser access** | `cors`, `jsonp` | Control browser origins and support JSONP where a legacy integration requires it. |
+| **Backend and integration** | `set-backend-service`, `forward-request`, `send-request`, `send-one-way-request`, `mock-response`, `retry`, `limit-concurrency` | Route requests, call auxiliary services, return a mock response, retry transient failures, or cap concurrent work. |
+| **Transformation** | `rewrite-uri`, `set-header`, `set-query-parameter`, `set-variable`, `set-body`, `find-and-replace`, `xml-to-json`, `json-to-xml`, `validate-content` | Adapt URLs, headers, parameters, bodies, and content formats between public and backend contracts. |
+| **Control flow and responses** | `choose`, `return-response`, `wait`, `set-status`, `base` | Branch on request context, short-circuit with a response, coordinate policy branches, set status details, or inherit policies from a broader scope. |
+| **GraphQL** | `validate-graphql-request`, `graphql-rate-limit`, `set-graphql-resolver` | Validate GraphQL requests, limit query cost or rate, and configure resolver behavior. |
+| **Observability** | `trace`, `log-to-eventhub` | Emit diagnostic information or send selected gateway data to Azure Event Hubs. Do not record tokens, subscription keys, or sensitive payloads. |
+
+### Applying Rate Limiting and CORS
+
+Rate limiting protects backend capacity by restricting how many requests a caller can make during a rolling renewal period. Use `rate-limit-by-key` when the limit should apply independently to each subscription, client IP, or token claim. Use `rate-limit` when one shared limit should apply to all callers at the policy scope. Use `quota-by-key` for a larger business allowance, such as a daily or monthly number of calls; a rate limit controls bursts, while a quota controls total consumption over a longer period.
+
+CORS (Cross-Origin Resource Sharing) is needed when browser JavaScript hosted at one origin calls an API hosted at another origin. Allow only the production dashboard origins, methods, and headers that the application needs. CORS is a browser-enforced control, not authentication, and it does not protect requests made by scripts or tools that ignore browser CORS rules. Keep OAuth 2.0 or another authentication mechanism in place for API access.
+
+#### Real-World Sample: Retailer Shipment Dashboard
+
+The retailer hosts its operations dashboard at `https://dashboard.contoso.com`. The dashboard calls the shipment API from a browser, while logistics partners also call the same API server to server. APIM can allow the dashboard origin, permit the required preflight headers, and limit each partner subscription to 60 requests per minute. A separate product quota can cap a partner at 100,000 calls per month.
+
+Apply the policies at the API or product scope. Put CORS in the inbound section before other policies so APIM can handle browser preflight requests consistently, and keep the rate-limit counter keyed to the subscription so one partner does not consume another partner's allowance:
+
+```xml
+<policies>
+  <inbound>
+    <base />
+    <cors allow-credentials="true">
+      <allowed-origins>
+        <origin>https://dashboard.contoso.com</origin>
+      </allowed-origins>
+      <allowed-methods preflight-result-max-age="600">
+        <method>GET</method>
+        <method>POST</method>
+        <method>OPTIONS</method>
+      </allowed-methods>
+      <allowed-headers>
+        <header>Authorization</header>
+        <header>Content-Type</header>
+        <header>Ocp-Apim-Subscription-Key</header>
+      </allowed-headers>
+    </cors>
+    <rate-limit-by-key calls="60"
+                       renewal-period="60"
+                       counter-key="@(context.Subscription.Key)" />
+    <quota-by-key calls="100000"
+                  renewal-period="2592000"
+                  counter-key="@(context.Subscription.Key)" />
+  </inbound>
+  <backend>
+    <base />
+  </backend>
+  <outbound>
+    <base />
+  </outbound>
+  <on-error>
+    <base />
+  </on-error>
+</policies>
+```
+
+When a subscription exceeds the rate limit, APIM rejects the request with `429 Too Many Requests`; clients should honor the retry information and use backoff rather than immediately retrying. Test preflight requests with the exact production origin and headers, do not use `*` with credentials, and do not list development origins in a production policy. If callers do not have subscriptions, use a stable client identifier such as a validated token claim or a carefully chosen IP-based key, recognizing that IP addresses can be shared by many users.
 
 ### Example Policy
 
