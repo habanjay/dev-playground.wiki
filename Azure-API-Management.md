@@ -30,6 +30,73 @@ An APIM instance can provide one public integration boundary:
 
 The retailer can rotate credentials, measure usage, version contracts, and block abusive traffic at the gateway while the backend teams continue to evolve their services independently.
 
+## 🔌 Connecting with Third-Party Services
+
+APIM is useful when an organization needs to expose an API to partners or external applications without exposing the backend service directly. The gateway becomes the controlled integration boundary: it accepts the consumer request, applies the configured policies, routes the request to the backend, and returns the response. This allows the public contract and consumer experience to evolve independently from internal implementation details.
+
+### The Three APIM Experiences
+
+- **Developer portal:** Consumers discover APIs, read documentation, request product subscriptions, try operations, and review the access available to them.
+- **Publisher portal:** API owners import or define API contracts, configure products, manage subscriptions, apply policies, and inspect usage analytics.
+- **API gateway:** The runtime facade validates credentials, enforces quotas and rate limits, transforms requests or responses, routes traffic, and can cache backend responses.
+
+APIM also supports a self-hosted gateway for scenarios where gateway execution must be closer to private or distributed backends. Confirm the gateway and networking features supported by the selected APIM tier before committing to that topology.
+
+### A Practical Publishing Workflow
+
+For a partner-facing API, the workflow is typically:
+
+1. Create an APIM instance with an organization name and administrator contact for the publisher and developer portal experiences.
+2. Import an OpenAPI document so APIM can create the operations, parameters, schemas, and documentation from the contract of record.
+3. Set the public URL suffix, backend URL, protocol, versioning strategy, and any required tags.
+4. Add the API to a product. A product can contain one or more related APIs and defines their consumer-facing description, terms, visibility, approval process, and subscription requirements.
+5. Configure authentication and gateway policies, then test operations through the portal before publishing the product.
+6. Publish documentation through the developer portal and monitor requests, failures, latency, and consumption by product or subscription.
+
+Products can be **open** or **protected**. An open product does not require a subscription key, while a protected product requires consumers to subscribe before calling its APIs. An open product is not automatically an unsecured API: OAuth 2.0, certificates, IP restrictions, and other gateway policies can still protect it. The same API can belong to multiple products when different consumer groups need different access rules or usage limits.
+
+### Example: Import and Test a Conference API
+
+To publish an existing API, open **APIs** in the Azure portal, choose **OpenAPI**, and import the API from its specification URL or an uploaded document. APIM populates the display name, API name, description, and operations from the specification. Choose a unique public suffix such as `msconference`, associate the API with an appropriate product, and create it.
+
+After the import completes, select an operation such as `GET /speakers` in the **Test** view. Supply any required query parameters or headers and send the request through the gateway. A successful response confirms that the operation contract, gateway route, backend configuration, and required policies work together. This portal test is useful for validating the integration before sharing the developer portal with external consumers.
+
+### Policies as an Integration Layer
+
+Policies are XML statements executed sequentially in the inbound, backend, outbound, and error stages of the gateway pipeline. They can add controls or adapt the public contract without requiring a change to the backend application. Common examples include:
+
+- limiting calls by subscription, IP address, or token claim;
+- validating OAuth 2.0 or Microsoft Entra ID tokens;
+- rewriting a public URI or selecting a backend service;
+- converting JSON and XML representations;
+- adding, changing, or removing headers and query parameters; and
+- caching responses or returning a controlled error.
+
+For example, a publisher might remove an internal header from every response and add a rate limit for each protected product subscription:
+
+```xml
+<policies>
+  <inbound>
+    <base />
+    <rate-limit-by-key calls="60"
+                       renewal-period="60"
+                       counter-key="@(context.Subscription.Key)" />
+  </inbound>
+  <backend>
+    <base />
+  </backend>
+  <outbound>
+    <base />
+    <set-header name="X-Powered-By" exists-action="delete" />
+  </outbound>
+  <on-error>
+    <base />
+  </on-error>
+</policies>
+```
+
+Apply policies at the narrowest scope that matches the requirement, and review inherited policies from the all-API, product, API, and operation scopes. Store API definitions and policy XML in source control so changes can be reviewed, tested, and deployed consistently.
+
 ## 🧱 Architecture and Lifecycle
 
 | Component | Responsibility |
