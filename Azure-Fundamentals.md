@@ -121,4 +121,5 @@ Azure Fundamentals is less about memorizing product names and more about underst
 - [Azure Data Factory](Azure-Data-Factory)
 - [Azure API Management](Azure-API-Management)
 - [Azure Event Grid](Azure-Event-Grid)
+- [Azure Event Hubs](Azure-Event-Hubs)
 - [Event-Driven Architecture](Event-Driven-Architecture)

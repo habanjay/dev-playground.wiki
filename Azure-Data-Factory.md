@@ -159,6 +159,7 @@ Azure Data Factory provides a visual and automatable way to connect data sources
 - [Azure API Management](Azure-API-Management)
 - [Event-Driven Architecture](Event-Driven-Architecture)
 - [Azure Event Grid](Azure-Event-Grid)
+- [Azure Event Hubs](Azure-Event-Hubs)
 - [Data Persistence](Data-Persistence)
 - [Data Access Patterns](Data-Access)
 - [EF Core Overview](EF-Core-Overview)

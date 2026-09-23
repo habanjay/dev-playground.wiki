@@ -11,7 +11,7 @@ Azure Event Grid is a managed publish-subscribe service for routing discrete eve
 
 Event Grid separates the event producer from its consumers. The producer publishes to a topic, while event subscriptions decide which events are delivered to which handlers. This supports reactive automation, serverless processing, operational integration, and cross-service workflows without creating direct dependencies between every participating system.
 
-Event Grid is designed for event notification and routing. Use [Azure Event Hubs](Event-Driven-Architecture) for high-throughput partitioned streams, or Azure Service Bus when a command-oriented workflow requires queues, sessions, transactions, or competing consumers.
+Event Grid is designed for event notification and routing. Use [Azure Event Hubs](Azure-Event-Hubs) for high-throughput partitioned streams, or Azure Service Bus when a command-oriented workflow requires queues, sessions, transactions, or competing consumers.
 
 ## 🚚 Real-World Scenario: Logistics Shipment Tracking
 
@@ -168,6 +168,7 @@ Azure Event Grid provides managed event routing between Azure resources, applica
 - [Event-Driven Architecture](Event-Driven-Architecture)
 - [Cloud and Deployment](Cloud-Deployment)
 - [Azure Fundamentals](Azure-Fundamentals)
+- [Azure Event Hubs](Azure-Event-Hubs)
 - [Azure Data Factory](Azure-Data-Factory)
 - [Azure API Management](Azure-API-Management)
 - [Azure Functions](Cloud-Deployment#azure-functions)

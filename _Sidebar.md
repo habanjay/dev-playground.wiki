@@ -57,6 +57,7 @@
         - [☁️ Azure Fundamentals](Azure-Fundamentals)
         - [⚡ Event-Driven Architecture](Event-Driven-Architecture)
         - [⚡ Azure Event Grid](Azure-Event-Grid)
+        - [⚡ Azure Event Hubs](Azure-Event-Hubs)
         - [🏭 Azure Data Factory](Azure-Data-Factory)
         - [🚪 Azure API Management](Azure-API-Management)
     - [🧪 Testing and Quality](Testing-Quality)
