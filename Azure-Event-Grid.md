@@ -45,13 +45,30 @@ Each subscription can filter on the event type or subject. A delay notification 
 
 The subscription and handler model is the same for both topic types. The main difference is who owns and produces the source events.
 
-## 🔁 Event Delivery Flow
+## 🔁 Event Delivery with Azure Event Grid
 
-1. A producer publishes a valid event to a topic endpoint.
-2. Event Grid evaluates the event subscriptions attached to that topic.
-3. Matching events are delivered to each configured handler.
-4. A successful handler response acknowledges the delivery.
-5. Failed deliveries are retried according to the delivery policy and can eventually be dead-lettered.
+Azure Event Grid acts as a communications back plane between event sources and event handlers:
+
+- **Event source or publisher:** The origin of an event, such as IoT Hub, Azure Storage, Service Bus, Event Hubs, or a custom application. An event describes something that happened, such as a device connection, blob creation, blob deletion, or document update. It may contain the related data or only notify consumers that a change occurred.
+- **Topic:** The endpoint where a publisher sends events. Azure services expose **system topics**, while application-owned publishers typically use **custom topics**.
+- **Event subscription:** A configured endpoint and routing rule that selects events from a topic and delivers them to a handler. One topic can have many subscriptions.
+- **Event handler or subscriber:** A service that receives and reacts to matching events, such as Azure Functions, Storage queues or blobs, Logic Apps, Event Hubs, Service Bus, or an HTTPS webhook.
+
+In one sentence: event handlers subscribe to topics of interest, event sources publish events to those topics, and Event Grid brokers the delivery between them.
+
+### Event Delivery Flow
+
+1. Create a system topic for an Azure service or a custom topic for an application event source.
+2. Create one or more event subscriptions for the topic and select the event types or subjects each handler needs.
+3. The publisher sends an event to the topic endpoint.
+4. Event Grid evaluates the subscription filters and delivers each matching event to its configured handler.
+5. A successful handler response acknowledges delivery. Failed deliveries are retried according to the delivery policy and can eventually be dead-lettered.
+
+### Example: Blob Events to a Storage Queue
+
+Suppose a storage account contains a blob container that publishes events and a storage queue that handles them. A system topic can be configured with a subscription that delivers `BlobCreated`, `BlobDeleted`, and `BlobTierChanged` events to that queue.
+
+Uploading a blob produces a creation event. Changing its access tier from hot to cool produces a separate tier-change event. The queue receives both events independently, allowing a worker, Azure Function, or other consumer to process each event without the storage account having a direct dependency on that consumer. Additional subscriptions can be added to the same system topic for other handlers, such as a Logic App or an HTTPS webhook.
 
 Event Grid delivery is at least once. A handler must be idempotent because the same event can be delivered more than once. Use the event `id`, a domain identifier, or a dedicated processing record to prevent duplicate side effects.
 
