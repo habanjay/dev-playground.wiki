@@ -6,6 +6,7 @@
 - [Event-Driven Architecture](Event-Driven-Architecture): producers, brokers, consumers, event contracts, delivery semantics, and Azure messaging choices.
 - [Azure Event Grid](Azure-Event-Grid): managed event topics, subscriptions, filtering, delivery policies, and serverless handlers.
 - [Azure Event Hubs](Azure-Event-Hubs): partitioned event streams, consumer groups, retention, checkpoints, and high-throughput ingestion.
+- [Message-Based Solutions](Develop-Message-Based-Solutions): choosing Event Grid, Event Hubs, Service Bus, and Storage Queues for notifications, streams, and asynchronous work.
 - [Azure Data Factory](Azure-Data-Factory): managed pipelines for data movement, transformation orchestration, scheduling, and monitoring.
 - [Azure API Management](Azure-API-Management): managed API gateway, security policies, consumer products, versioning, and developer onboarding.
 

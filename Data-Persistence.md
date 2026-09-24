@@ -28,6 +28,7 @@ Related: [BCL](BCL) · [JSON in .NET](JSON.NET) · [XML in .NET](XML-in-.NET) ·
 - Redis
 
 ## Messaging
+- [Message-Based Solutions](Develop-Message-Based-Solutions)
 - Azure Service Bus
 - RabbitMQ
 - Kafka

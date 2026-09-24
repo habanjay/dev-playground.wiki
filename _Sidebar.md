@@ -58,6 +58,7 @@
         - [⚡ Event-Driven Architecture](Event-Driven-Architecture)
         - [⚡ Azure Event Grid](Azure-Event-Grid)
         - [⚡ Azure Event Hubs](Azure-Event-Hubs)
+        - [📨 Message-Based Solutions](Develop-Message-Based-Solutions)
         - [🏭 Azure Data Factory](Azure-Data-Factory)
         - [🚪 Azure API Management](Azure-API-Management)
     - [🧪 Testing and Quality](Testing-Quality)

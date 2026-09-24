@@ -122,4 +122,5 @@ Azure Fundamentals is less about memorizing product names and more about underst
 - [Azure API Management](Azure-API-Management)
 - [Azure Event Grid](Azure-Event-Grid)
 - [Azure Event Hubs](Azure-Event-Hubs)
+- [Message-Based Solutions](Develop-Message-Based-Solutions)
 - [Event-Driven Architecture](Event-Driven-Architecture)
