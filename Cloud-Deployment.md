@@ -9,6 +9,7 @@
 - [Message-Based Solutions](Develop-Message-Based-Solutions): choosing Event Grid, Event Hubs, Service Bus, and Storage Queues for notifications, streams, and asynchronous work.
 - [Azure Data Factory](Azure-Data-Factory): managed pipelines for data movement, transformation orchestration, scheduling, and monitoring.
 - [Azure API Management](Azure-API-Management): managed API gateway, security policies, consumer products, versioning, and developer onboarding.
+- [Azure DevOps Foundations](Azure-DevOps): Azure resources, identity, agent connectivity, artifacts, deployment targets, and monitoring for delivery pipelines.
 
 ## Azure App Service
 

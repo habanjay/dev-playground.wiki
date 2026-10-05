@@ -120,6 +120,7 @@ Azure Fundamentals is less about memorizing product names and more about underst
 - [Data Persistence](Data-Persistence)
 - [Azure Data Factory](Azure-Data-Factory)
 - [Azure API Management](Azure-API-Management)
+- [Azure DevOps Foundations](Azure-DevOps)
 - [Azure Event Grid](Azure-Event-Grid)
 - [Azure Event Hubs](Azure-Event-Hubs)
 - [Message-Based Solutions](Develop-Message-Based-Solutions)

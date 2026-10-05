@@ -61,6 +61,7 @@
         - [📨 Message-Based Solutions](Develop-Message-Based-Solutions)
         - [🏭 Azure Data Factory](Azure-Data-Factory)
         - [🚪 Azure API Management](Azure-API-Management)
+        - [🔄 Azure DevOps Foundations](Azure-DevOps)
     - [🧪 Testing and Quality](Testing-Quality)
     - [🚀 Performance](Performance)
     - [🔐 Security](Security)
