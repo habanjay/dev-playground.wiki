@@ -6,6 +6,7 @@
             - [🧾 JSON in .NET](JSON.NET)
             - [🔤 LINQ in C#](LINQ)
         - [🧑‍💻 C# Language](CSharp-Language)
+        - [🤖 Machine Learning Concepts](Machine-Learning-Concepts)
         - [🏛️ Patterns and Architecture](Patterns-Architecture)
             - [🧩 Design Patterns](Design-Patterns)
                 - [🏗️ Creational Patterns](Creational-Patterns)

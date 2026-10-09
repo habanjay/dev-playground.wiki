@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title description">
+  <title id="title">Machine learning workflow</title>
+  <desc id="description">Data is prepared and used to train a model, which is evaluated, deployed, and monitored.</desc>
+  <defs>
+    <style>
+      .background { fill: #f8fafc; }
+      .heading { font: 700 28px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 17px Arial, sans-serif; fill: #1e293b; }
+      .detail { font: 400 13px Arial, sans-serif; fill: #475569; }
+      .step { stroke-width: 2; rx: 14; }
+      .data { fill: #e0f2fe; stroke: #0284c7; }
+      .train { fill: #dcfce7; stroke: #16a34a; }
+      .evaluate { fill: #fef3c7; stroke: #d97706; }
+      .deploy { fill: #ede9fe; stroke: #7c3aed; }
+      .monitor { fill: #fee2e2; stroke: #dc2626; }
+      .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#64748b" />
+    </marker>
+  </defs>
+  <rect class="background" width="1100" height="360" />
+  <text class="heading" x="40" y="54">Machine Learning Workflow</text>
+  <rect class="step data" x="35" y="125" width="175" height="125" />
+  <text class="label" x="65" y="170">Prepare data</text>
+  <text class="detail" x="65" y="199">Examples and features</text>
+  <text class="detail" x="65" y="220">Quality and labels</text>
+  <rect class="step train" x="250" y="125" width="175" height="125" />
+  <text class="label" x="305" y="170">Train</text>
+  <text class="detail" x="280" y="199">Fit preprocessing</text>
+  <text class="detail" x="280" y="220">and a model</text>
+  <rect class="step evaluate" x="465" y="125" width="175" height="125" />
+  <text class="label" x="505" y="170">Evaluate</text>
+  <text class="detail" x="495" y="199">Held-out data</text>
+  <text class="detail" x="495" y="220">Decision-based metrics</text>
+  <rect class="step deploy" x="680" y="125" width="175" height="125" />
+  <text class="label" x="730" y="170">Deploy</text>
+  <text class="detail" x="710" y="199">Make predictions</text>
+  <text class="detail" x="710" y="220">for new examples</text>
+  <rect class="step monitor" x="895" y="125" width="175" height="125" />
+  <text class="label" x="925" y="170">Monitor</text>
+  <text class="detail" x="920" y="199">Quality and drift</text>
+  <text class="detail" x="920" y="220">Review and improve</text>
+  <path class="arrow" d="M210 188 L245 188" />
+  <path class="arrow" d="M425 188 L460 188" />
+  <path class="arrow" d="M640 188 L675 188" />
+  <path class="arrow" d="M855 188 L890 188" />
+</svg>
