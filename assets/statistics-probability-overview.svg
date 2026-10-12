@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title description">
+  <title id="title">Statistics and probability distributions</title>
+  <desc id="description">A symmetric normal distribution and a right-skewed distribution illustrate different shapes in data.</desc>
+  <defs>
+    <style>
+      .background { fill: #f8fafc; }
+      .heading { font: 700 25px Arial, sans-serif; fill: #1e293b; }
+      .label { font: 600 17px Arial, sans-serif; fill: #1e293b; }
+      .detail { font: 400 13px Arial, sans-serif; fill: #475569; }
+      .axis { stroke: #64748b; stroke-width: 2; }
+      .normal { fill: none; stroke: #0284c7; stroke-width: 4; }
+      .skewed { fill: none; stroke: #7c3aed; stroke-width: 4; }
+      .marker { stroke: #dc2626; stroke-width: 2; stroke-dasharray: 5 4; }
+    </style>
+  </defs>
+  <rect class="background" width="1000" height="350" rx="16" />
+  <text class="heading" x="40" y="48">Distribution shape helps explain data</text>
+  <text class="label" x="115" y="92">Approximately normal</text>
+  <text class="label" x="605" y="92">Right-skewed</text>
+  <line class="axis" x1="60" y1="275" x2="455" y2="275" />
+  <path class="normal" d="M65 273 C120 272 155 260 185 222 C214 185 232 122 257 115 C282 122 300 185 329 222 C359 260 394 272 450 273" />
+  <line class="marker" x1="257" y1="117" x2="257" y2="277" />
+  <text class="detail" x="247" y="302">mean = median</text>
+  <line class="axis" x1="545" y1="275" x2="940" y2="275" />
+  <path class="skewed" d="M550 273 C575 271 586 250 596 190 C605 137 622 121 647 145 C672 168 694 205 722 229 C768 260 828 271 937 273" />
+  <line class="marker" x1="625" y1="125" x2="625" y2="277" />
+  <line class="marker" x1="671" y1="154" x2="671" y2="277" />
+  <text class="detail" x="594" y="302">median</text>
+  <text class="detail" x="660" y="322">mean</text>
+  <text class="detail" x="397" y="335">Values</text>
+</svg>

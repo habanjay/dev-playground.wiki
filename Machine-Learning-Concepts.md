@@ -97,4 +97,6 @@ Text, images, and speech need to be represented in a form a model can process. T
 ## Related Pages
 
 - [Fundamentals](Fundamentals)
+- [Machine Learning Data Prep](Machine-Learning-Data-Prep)
+- [Data-Driven Decision Making](Machine-Learning-Data-Decision-Making)
 - [Performance](Performance)
